@@ -724,11 +724,48 @@ h3 {
   font-size: 0.92rem;
 }
 
-.cert-group-title {
-  margin: 26px 0 12px;
-  padding-bottom: 6px;
+.cert-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: #000080;
+  border: 5px ridge #00ffff;
+}
+
+.cert-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 8px 10px;
+  border-bottom: 2px dotted #00ffff;
+}
+
+.cert-list li:last-child {
+  border-bottom: 0;
+}
+
+.cert-list li:nth-child(even) {
+  background: #400040;
+}
+
+.cert-date {
+  flex: 0 0 auto;
+  min-width: 8ch;
+  color: #ffff00;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+}
+
+.cert-issuer {
+  margin-left: auto;
   color: #00ff00;
-  border-bottom: 3px dashed #ff00ff;
+  font-family: "Courier New", monospace;
+  font-size: 0.9rem;
+}
+
+.cert-nolink {
+  font-weight: bold;
 }
 
 .contact-band {
@@ -805,6 +842,11 @@ h3 {
 
   .article-links {
     columns: 1;
+  }
+
+  .cert-issuer {
+    flex-basis: 100%;
+    margin-left: 0;
   }
 
   .button {
