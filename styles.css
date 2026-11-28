@@ -854,3 +854,19 @@ h3 {
     text-align: center;
   }
 }
+
+/* === Projekte === */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-card h3 a {
+  color: inherit;
+}
+
+.project-card .button {
+  align-self: flex-start;
+  margin-top: auto;
+}

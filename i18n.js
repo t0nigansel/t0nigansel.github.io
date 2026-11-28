@@ -15,6 +15,7 @@
       "nav.articles": "Artikel",
       "nav.contact": "Kontakt",
       "nav.bookmarks": "Lesezeichen",
+      "nav.projects": "Projekte",
       "footer.backHome": "Zurueck zur Startseite",
       "meta.imageAlt": "Portrait von Toni Gansel",
 
@@ -48,6 +49,11 @@
       "index.facts.available.dt": "Verfuegbar",
       "index.facts.available.dd": "ab September 2026",
       "index.facts.contact.dt": "Kontakt",
+
+      "index.projects.kicker": "Projekte",
+      "index.projects.h2": "Was ich selbst baue",
+      "index.projects.cvkit.p": "Lebenslaeufe in mehreren Varianten pflegen, auf Stellen zuschneiden und mit eigenen Templates als PDF erzeugen.",
+      "index.projects.faktio.p": "Rechnungen, Belege, Kunden und Steuern an einem Ort - schlanke Buchhaltung fuer Selbststaendige.",
 
       "index.services.kicker": "Schwerpunkte",
       "index.services.h2": "AI Engineering, Security und Qualitaet zusammen denken",
@@ -214,6 +220,7 @@
       "nav.articles": "Articles",
       "nav.contact": "Contact",
       "nav.bookmarks": "Bookmarks",
+      "nav.projects": "Projects",
       "footer.backHome": "Back to home",
       "meta.imageAlt": "Portrait of Toni Gansel",
 
@@ -247,6 +254,11 @@
       "index.facts.available.dt": "Available",
       "index.facts.available.dd": "from September 2026",
       "index.facts.contact.dt": "Contact",
+
+      "index.projects.kicker": "Projects",
+      "index.projects.h2": "Things I build myself",
+      "index.projects.cvkit.p": "Maintain CVs in multiple variants, tailor them to job postings and render them as PDFs with your own templates.",
+      "index.projects.faktio.p": "Invoices, receipts, customers and taxes in one place - lean bookkeeping for freelancers.",
 
       "index.services.kicker": "Focus areas",
       "index.services.h2": "Thinking AI engineering, security and quality together",
