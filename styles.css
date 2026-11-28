@@ -121,8 +121,8 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
-  padding: 8px;
+  gap: 6px;
+  padding: 8px 0;
   background: var(--bg);
 }
 
@@ -146,13 +146,14 @@ a:hover {
 
 .nav-links a {
   display: inline-block;
-  padding: 0.45rem 0.8rem;
+  padding: 0.4rem 0.5rem;
+  white-space: nowrap;
   color: var(--mag);
   background: #0a0a0a;
   border: 1px solid #333333;
   border-left: 4px solid var(--mag);
   font-family: "Courier New", Courier, monospace;
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: bold;
   text-decoration: none;
 }
@@ -163,6 +164,7 @@ a:hover {
   background: var(--bg);
 }
 
+body[data-page="proj"] .nav-links a[href="projects.html"],
 body[data-page="cert"] .nav-links a[href="certifications.html"],
 body[data-page="art"] .nav-links a[href="articles.html"],
 body[data-page="book"] .nav-links a[href="bookmarks.html"] {

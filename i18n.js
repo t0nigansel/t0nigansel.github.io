@@ -50,11 +50,6 @@
       "index.facts.available.dd": "ab September 2026",
       "index.facts.contact.dt": "Kontakt",
 
-      "index.projects.kicker": "Projekte",
-      "index.projects.h2": "Was ich selbst baue",
-      "index.projects.cvkit.p": "Lebenslaeufe in mehreren Varianten pflegen, auf Stellen zuschneiden und mit eigenen Templates als PDF erzeugen.",
-      "index.projects.faktio.p": "Rechnungen, Belege, Kunden und Steuern an einem Ort - schlanke Buchhaltung fuer Selbststaendige.",
-
       "index.services.kicker": "Schwerpunkte",
       "index.services.h2": "AI Engineering, Security und Qualitaet zusammen denken",
       "index.services.card1.h3": "AI Engineering",
@@ -124,6 +119,11 @@
       "index.timeline.item6.desc": "Test Engineer - Keyword-basierte Tests, manuelle Tests",
       "index.timeline.item7.desc": "Softwareentwickler - JEE-Entwicklung, Build-Automatisierung, Serveradministration",
 
+      "index.projectsTeaser.kicker": "Projekte",
+      "index.projectsTeaser.h2": "Was ich selbst baue",
+      "index.projectsTeaser.p": "Eigene Produkte, gebaut mit AI-Tools und mit dem Anspruch, dass sie im Alltag wirklich funktionieren: CVKit, faktio und mehr, das noch kommt.",
+      "index.projectsTeaser.btn": "Alle Projekte anzeigen",
+
       "index.certsTeaser.kicker": "Zertifizierungen",
       "index.certsTeaser.h2": "AI, Security, Testing und ein bisschen Papierkrieg",
       "index.certsTeaser.p": "Die Liste reicht von Claude Code, Coding Agents und LLM Red Teaming bis zu ISTQB, Secure Software Engineering, Cybersecurity und Scrum.",
@@ -140,6 +140,19 @@
       "index.contact.availability": "Remote-first verfuegbar fuer Unternehmen in DE und EU.",
       "index.contact.btnPrimary": "Auf LinkedIn schreiben",
       "index.contact.btnGithub": "GitHub-Projekte ansehen",
+
+      // projects
+      "proj.meta.title": "Projekte | Toni Gansel",
+      "proj.meta.description": "Eigene Projekte von Toni Gansel: CVKit, faktio und weitere Tools.",
+      "proj.meta.ogDescription": "Eigene Produkte, gebaut mit AI-Tools: CVKit, faktio und mehr.",
+      "proj.marquee": "*** Projekte !!! Selbst gebaut !!! Frisch aus dem Editor !!! Bitte ins Gaestebuch eintragen ***",
+      "proj.intro.kicker": "Projekte",
+      "proj.intro.h1": "Was ich selbst baue.",
+      "proj.intro.p": "Eigene Produkte, entstanden mit Claude Code und Codex - mit demselben Anspruch an Qualitaet und Sicherheit wie im Kundenprojekt. Die Liste waechst.",
+      "proj.list.kicker": "Live",
+      "proj.list.h2": "Online und benutzbar.",
+      "proj.cvkit.p": "Lebenslaeufe in mehreren Varianten pflegen, auf Stellen zuschneiden und mit eigenen Templates als PDF erzeugen.",
+      "proj.faktio.p": "Rechnungen, Belege, Kunden und Steuern an einem Ort - schlanke Buchhaltung fuer Selbststaendige.",
 
       // certifications
       "cert.meta.title": "Zertifizierungen | Toni Gansel",
@@ -255,11 +268,6 @@
       "index.facts.available.dd": "from September 2026",
       "index.facts.contact.dt": "Contact",
 
-      "index.projects.kicker": "Projects",
-      "index.projects.h2": "Things I build myself",
-      "index.projects.cvkit.p": "Maintain CVs in multiple variants, tailor them to job postings and render them as PDFs with your own templates.",
-      "index.projects.faktio.p": "Invoices, receipts, customers and taxes in one place - lean bookkeeping for freelancers.",
-
       "index.services.kicker": "Focus areas",
       "index.services.h2": "Thinking AI engineering, security and quality together",
       "index.services.card1.h3": "AI Engineering",
@@ -329,6 +337,11 @@
       "index.timeline.item6.desc": "Test Engineer - keyword-driven and manual testing",
       "index.timeline.item7.desc": "Software Developer - JEE development, build automation, server administration",
 
+      "index.projectsTeaser.kicker": "Projects",
+      "index.projectsTeaser.h2": "Things I build myself",
+      "index.projectsTeaser.p": "My own products, built with AI tools and meant to actually work in everyday use: CVKit, faktio and more to come.",
+      "index.projectsTeaser.btn": "View all projects",
+
       "index.certsTeaser.kicker": "Certifications",
       "index.certsTeaser.h2": "AI, security, testing and a bit of paperwork",
       "index.certsTeaser.p": "The list ranges from Claude Code, coding agents and LLM red teaming to ISTQB, secure software engineering, cybersecurity and Scrum.",
@@ -345,6 +358,19 @@
       "index.contact.availability": "Available remote-first for companies in Germany and the EU.",
       "index.contact.btnPrimary": "Message on LinkedIn",
       "index.contact.btnGithub": "View GitHub Projects",
+
+      // projects
+      "proj.meta.title": "Projects | Toni Gansel",
+      "proj.meta.description": "Toni Gansel's own projects: CVKit, faktio and more tools.",
+      "proj.meta.ogDescription": "My own products, built with AI tools: CVKit, faktio and more.",
+      "proj.marquee": "*** Projects !!! Home-made !!! Fresh out of the editor !!! Please sign the guestbook ***",
+      "proj.intro.kicker": "Projects",
+      "proj.intro.h1": "Things I build myself.",
+      "proj.intro.p": "My own products, built with Claude Code and Codex - held to the same quality and security bar as client work. The list keeps growing.",
+      "proj.list.kicker": "Live",
+      "proj.list.h2": "Online and ready to use.",
+      "proj.cvkit.p": "Maintain CVs in multiple variants, tailor them to job postings and render them as PDFs with your own templates.",
+      "proj.faktio.p": "Invoices, receipts, customers and taxes in one place - lean bookkeeping for freelancers.",
 
       // certifications
       "cert.meta.title": "Certifications | Toni Gansel",

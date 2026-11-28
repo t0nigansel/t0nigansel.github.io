@@ -78,11 +78,11 @@
         <span>Toni Gansel</span>
       </a>
       <nav class="nav-links">
-        <a href="#projekte" data-i18n="nav.projects">Projekte</a>
         <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
         <a href="#profil" data-i18n="nav.profile">Profil</a>
         <a href="#cv" data-i18n="nav.cv">CV</a>
         <a href="#werdegang" data-i18n="nav.timeline">Werdegang</a>
+        <a href="projects.html" data-i18n="nav.projects">Projekte</a>
         <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
         <a href="articles.html" data-i18n="nav.articles">Artikel</a>
         <a href="bookmarks.html" data-i18n="nav.bookmarks">Lesezeichen</a>
@@ -153,34 +153,6 @@
             <dd><a href="https://de.linkedin.com/in/toni-gansel-814813245">LinkedIn</a></dd>
           </div>
         </dl>
-      </section>
-
-      <!-- ============ PROJEKTE ============ -->
-      <!-- Neues Projekt: einfach ein weiteres <article class="service-card project-card"> anhaengen
-           und die Texte in i18n.js (de + en) unter index.projects.<name>.* ergaenzen. -->
-      <section class="section intro" id="projekte">
-        <div>
-          <p class="section-kicker" data-i18n="index.projects.kicker">Projekte</p>
-          <h2 data-i18n="index.projects.h2">Was ich selbst baue</h2>
-        </div>
-        <div class="service-grid">
-          <article class="service-card project-card">
-            <h3><a href="https://www.cvkit.io" target="_blank" rel="noopener">CVKit</a></h3>
-            <p data-i18n="index.projects.cvkit.p">
-              Lebenslaeufe in mehreren Varianten pflegen, auf Stellen zuschneiden
-              und mit eigenen Templates als PDF erzeugen.
-            </p>
-            <a class="button secondary" href="https://www.cvkit.io" target="_blank" rel="noopener">www.cvkit.io</a>
-          </article>
-          <article class="service-card project-card">
-            <h3><a href="https://www.faktio.net" target="_blank" rel="noopener">faktio</a></h3>
-            <p data-i18n="index.projects.faktio.p">
-              Rechnungen, Belege, Kunden und Steuern an einem Ort -
-              schlanke Buchhaltung fuer Selbststaendige.
-            </p>
-            <a class="button secondary" href="https://www.faktio.net" target="_blank" rel="noopener">www.faktio.net</a>
-          </article>
-        </div>
       </section>
 
       <!-- ============ GREATEST HITS ============ -->
@@ -393,6 +365,20 @@
             <span class="timeline-company">Logica CMG</span>
             <span class="timeline-desc" data-i18n="index.timeline.item7.desc">Softwareentwickler - JEE-Entwicklung, Build-Automatisierung, Serveradministration</span>
           </div>
+        </div>
+      </section>
+
+      <section class="section split" id="projekte">
+        <div>
+          <p class="section-kicker" data-i18n="index.projectsTeaser.kicker">Projekte</p>
+          <h2 data-i18n="index.projectsTeaser.h2">Was ich selbst baue</h2>
+        </div>
+        <div class="article-list teaser-list">
+          <p data-i18n="index.projectsTeaser.p">
+            Eigene Produkte, gebaut mit AI-Tools und mit dem Anspruch, dass sie
+            im Alltag wirklich funktionieren: CVKit, faktio und mehr, das noch kommt.
+          </p>
+          <a class="button primary" href="projects.html" data-i18n="index.projectsTeaser.btn">Alle Projekte anzeigen</a>
         </div>
       </section>
 
