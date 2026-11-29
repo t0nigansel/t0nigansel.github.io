@@ -50,6 +50,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 .fig{position:relative;height:380px;margin-top:36px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .fig text{font-family:Figtree,system-ui,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round;fill:var(--ink)}
+.fig .stop{cursor:pointer;text-decoration:none}
+.fig .stop .ring{transition:stroke .2s}
+.fig .stop:hover .ring,.fig .stop:focus-visible .ring{stroke:var(--amber)}
+.fig .stop:focus{outline:none}
+.fig .stop:focus-visible text{text-decoration:underline}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));border-top:3px solid var(--line);margin-top:20px}
 .facts div{padding:16px 16px 4px 0}
 .facts strong{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
