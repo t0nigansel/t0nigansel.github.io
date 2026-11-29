@@ -1,13 +1,15 @@
 /* www.tgansel.com
-   Idee: ein Liniennetzplan. Drei Linien (AI blau, Security rot, Quality grün)
+   Idee: ein Liniennetzplan. Vier Linien (AI blau, Security rot, Quality grün, Agentic Tooling ocker)
    laufen im Umsteigeknoten Toni zusammen. Weißer Grund, Nacht #0e1116, Figtree.
+   Farben: gedeckt, je eine helle und dunkle Variante; jede erreicht 4,5:1 auf Grund,
+   Tönung und Kontaktfläche, taugt also auch für Text.
    Die Retro-Version liegt unverändert unter /retro/. */
 
 /* Figtree (SIL OFL) liegt lokal unter /assets/fonts: keine Verbindung zu Google beim Seitenaufruf */
 @font-face{font-family:Figtree;font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/figtree-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:Figtree;font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/figtree-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef0f3);--soft:light-dark(#555d68,#a3abb6);--rule:light-dark(#e3e6ea,#262c35);--tint:light-dark(#f4f6f8,#161b22);--blue:#0a5cff;--red:#e6261f;--green:#00a05a;--amber:#ffb400;--line:light-dark(#111418,#eef0f3);--pc:var(--blue)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef0f3);--soft:light-dark(#555d68,#a3abb6);--rule:light-dark(#e3e6ea,#262c35);--tint:light-dark(#f4f6f8,#161b22);--blue:light-dark(#2b5fad,#86aee8);--red:light-dark(#b5413b,#e8948a);--green:light-dark(#2a7a4b,#74c79a);--amber:light-dark(#8f6200,#e2b660);--calm:light-dark(#eaf0f8,#162030);--line:light-dark(#111418,#eef0f3);--pc:var(--blue)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -41,7 +43,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 /* Knöpfe */
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .btn,.button{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--line);margin-top:4px}
-.btn.main,.button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.main,.button.primary{background:var(--blue);border-color:var(--blue);color:var(--bg)}
 .btn:hover,.button:hover{transform:translateY(-1px)}
 
 /* Startseite: Kopf und Netzplan */
@@ -132,18 +134,18 @@ td:first-child{font-weight:800;font-size:17px}
 /* Artikel kurz */
 .arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px;margin-top:28px}
 .arts a,.compact-links a{display:flex;align-items:center;gap:12px;padding:16px;border:1.5px solid var(--rule);border-radius:14px;text-decoration:none;font-weight:600;background:var(--bg)}
-.arts a::before,.compact-links a::before{content:"PDF";font-size:13px;font-weight:800;color:#fff;background:var(--red);border-radius:6px;padding:2px 6px;flex:none}
+.arts a::before,.compact-links a::before{content:"PDF";font-size:13px;font-weight:800;color:var(--bg);background:var(--red);border-radius:6px;padding:2px 6px;flex:none}
 .arts a:hover,.compact-links a:hover{border-color:var(--line)}
 
 /* Kontakt */
-.contact{background:var(--blue);color:#fff}
+.contact{background:var(--calm);border-top:8px solid var(--blue)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 48px;align-items:center}
 .contact h2{font-size:clamp(32px,4.5vw,52px)}
-.contact p{opacity:.92;margin-top:14px;font-size:17px}
-.contact .btn{border-color:#fff;color:#fff}
-.contact .btn.main{background:#fff;color:#0a3fb0}
-.contact .mail{font-size:20px;font-weight:700;opacity:1}
-.contact .mail a{color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.contact p{color:var(--soft);margin-top:14px;font-size:17px}
+
+
+.contact .mail{font-size:20px;font-weight:700;color:var(--ink)}
+.contact .mail a{text-decoration:underline;text-decoration-color:var(--blue);text-underline-offset:4px;text-decoration-thickness:2px}
 
 /* Fuß */
 .foot{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 24px;max-width:calc(1240px + 10vw);margin:0 auto;border-top:1px solid var(--rule)}
@@ -152,7 +154,7 @@ td:first-child{font-weight:800;font-size:17px}
 /* Unterseiten */
 .section{padding:clamp(32px,4vw,56px) max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
 .section-kicker{color:var(--pc);font-weight:700;font-size:15px;margin-bottom:8px}
-body[data-page=book] .section-kicker{color:#b07a00}
+
 .article-page{border-bottom:10px solid var(--pc);padding-bottom:clamp(32px,4vw,56px)}
 .article-page h1{font-size:clamp(36px,5.5vw,64px);max-width:20ch}
 .article-page h2{margin-top:10px}
