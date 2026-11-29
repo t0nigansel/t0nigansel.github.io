@@ -151,7 +151,9 @@ body[data-page=book] .section-kicker{color:#b07a00}
 .article-links a:hover{color:var(--pc)}
 .compact-links{columns:1;display:grid;gap:10px}
 .compact-links li{border:0}
-.compact-links a{padding:14px 16px}
+.compact-links a{display:flex;align-items:center;gap:12px;padding:14px 16px}
+.legal h2{font-size:20px;margin-top:32px}
+.legal p{margin-top:8px;max-width:62ch}
 .cert-summary{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
 .cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:14px}
 .cert-card{border:1.5px solid var(--rule);border-radius:14px;padding:18px;background:var(--bg)}
