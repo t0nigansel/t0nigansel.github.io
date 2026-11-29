@@ -176,6 +176,7 @@
       "proj.civde.p": "Deutschland als Strategiespiel: alle Kreise, 195 Städte und echte Wirtschaftsdaten auf einer Hex-Karte, nach usaciv von Andrej Karpathy.",
       "proj.zuloni.p": "Software für die Hausverwaltung, mit Lesezugang für KI-Assistenten über MCP.",
       "proj.planets.p": "Das Sonnensystem in 3D zum Durchfliegen: Planeten, Monde und Zwergplaneten, dazu Sterne, Exoplaneten und Schwarze Löcher.",
+      "proj.xsability.p": "Prüft öffentliche Webseiten mit axe-core auf Barrierefreiheit nach WCAG 2.2 und zeigt, welche Elemente betroffen sind und was zu tun ist.",
 
       // certifications
       "cert.meta.title": "Zertifizierungen | Toni Gansel",
@@ -417,6 +418,7 @@
       "proj.civde.p": "Germany as a strategy game: every district, 195 cities and real economic data on a hex map, after Andrej Karpathy's usaciv.",
       "proj.zuloni.p": "Property management software, with read access for AI assistants via MCP.",
       "proj.planets.p": "Fly through the solar system in 3D: planets, moons and dwarf planets, plus stars, exoplanets and black holes.",
+      "proj.xsability.p": "Checks public websites for accessibility against WCAG 2.2 with axe-core, and shows which elements are affected and what to do.",
 
       // certifications
       "cert.meta.title": "Certifications | Toni Gansel",
