@@ -1,442 +1,299 @@
 <!doctype html>
 <html lang="de">
   <head>
-    <!-- === Basis === -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Toni Gansel | AI Engineering, Cybersecurity & Quality Engineering</title>
-    <meta name="description" content="Toni Gansel arbeitet an AI Engineering, Cybersecurity und Quality Engineering mit Claude Code, Codex, Testautomatisierung und Security Thinking.">
+    <title>Toni Gansel | Freelance Test Engineer für AI, Security & Quality</title>
+    <meta name="description" content="Toni Gansel, freiberuflicher Test Engineer: AI Engineering, Cybersecurity und Quality Engineering. Remote-first für Unternehmen in DE und EU.">
     <meta name="author" content="Toni Gansel">
     <link rel="canonical" href="https://www.tgansel.com/">
-
-    <!-- === Favicons === -->
-    <link rel="icon" href="assets/favicon-magenta.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-magenta-48.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-magenta-180.png">
-
-    <!-- === Crawler-Steuerung === -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="language" content="de">
-
-    <!-- === Open Graph (LinkedIn, Facebook, Slack-Previews) === -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_DE">
     <meta property="og:site_name" content="Toni Gansel">
-    <meta property="og:title" content="Toni Gansel | AI Engineering, Cybersecurity & Quality Engineering">
-    <meta property="og:description" content="AI Engineering, Cybersecurity und Quality Engineering fuer robuste, nachvollziehbare Software.">
+    <meta property="og:title" content="Toni Gansel | Freelance Test Engineer für AI, Security & Quality">
+    <meta property="og:description" content="Test Engineer für Sicherheit, Performance und AI-gestützte Automatisierung. Remote-first in DE und EU.">
     <meta property="og:url" content="https://www.tgansel.com/">
     <meta property="og:image" content="https://www.tgansel.com/assets/toni-profile.jpeg">
     <meta property="og:image:alt" content="Portrait von Toni Gansel">
-
-    <!-- === Twitter / X Card === -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Toni Gansel | AI Engineering, Cybersecurity & Quality Engineering">
-    <meta name="twitter:description" content="AI Engineering, Cybersecurity und Quality Engineering fuer robuste, nachvollziehbare Software.">
+    <meta name="twitter:title" content="Toni Gansel | Freelance Test Engineer für AI, Security & Quality">
+    <meta name="twitter:description" content="Test Engineer für Sicherheit, Performance und AI-gestützte Automatisierung. Remote-first in DE und EU.">
     <meta name="twitter:image" content="https://www.tgansel.com/assets/toni-profile.jpeg">
-
-    <!-- === Darstellung === -->
-    <meta name="theme-color" content="#ff00ff">
-
-    <!-- === Retro-Würze (rein dekorativ) === -->
-    <meta name="generator" content="Hand-coded, HTML 4.01-ish, No Frames">
-
-    <!-- === Structured Data (schema.org Person) === -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Toni Gansel",
-      "jobTitle": "Senior Test Engineer (Security, AI)",
-      "url": "https://www.tgansel.com/",
-      "image": "https://www.tgansel.com/assets/toni-profile.jpeg",
-      "sameAs": [
-        "https://de.linkedin.com/in/toni-gansel-814813245",
-        "https://github.com/t0nigansel",
-        "https://x.com/ToniGansel"
-      ],
-      "knowsAbout": ["AI Engineering", "Cybersecurity", "Quality Engineering", "LLM Red Teaming"]
-    }
-    </script>
-
+    <meta name="theme-color" content="#0a5cff">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body data-page="index">
-    <div class="top-strip">
-      <marquee behavior="alternate" scrollamount="7" data-i18n="index.marquee">*** Willkommen auf Toni's Homepage !!! AI Engineering | Cybersecurity | Quality Engineering !!! Best viewed with Netscape Navigator 4.0 ***</marquee>
-    </div>
-    <header class="site-header" aria-label="Hauptnavigation">
-      <div class="lang-switcher" role="group" aria-label="Sprache / Language">
-        <button type="button" class="lang-btn" data-lang="de" aria-label="Deutsch">
-          <img src="assets/flag-de.svg" alt="Deutsch">
-        </button>
-        <button type="button" class="lang-btn" data-lang="en" aria-label="English">
-          <img src="assets/flag-gb.svg" alt="English">
-        </button>
+    <header class="top">
+      <div class="nav">
+        <a class="logo" href="index.html"><i>TG</i>Toni Gansel</a>
+        <nav aria-label="Hauptnavigation">
+          <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
+          <a href="#referenzen" data-i18n="nav.refs">Referenzen</a>
+          <a href="projects.html" data-i18n="nav.projects">Projekte</a>
+          <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
+          <a href="articles.html" data-i18n="nav.articles">Artikel</a>
+          <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Sprache / Language">
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
       </div>
-      <a class="brand" href="#top" aria-label="Toni Gansel">
-        <img class="brand-logo" src="assets/logo-tg.svg" alt="">
-        <span>Toni Gansel</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
-        <a href="#profil" data-i18n="nav.profile">Profil</a>
-        <a href="#cv" data-i18n="nav.cv">CV</a>
-        <a href="#werdegang" data-i18n="nav.timeline">Werdegang</a>
-        <a href="projects.html" data-i18n="nav.projects">Projekte</a>
-        <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
-        <a href="articles.html" data-i18n="nav.articles">Artikel</a>
-        <a href="bookmarks.html" data-i18n="nav.bookmarks">Lesezeichen</a>
-        <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
-      </nav>
     </header>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <figure class="hero-photo">
-          <img src="assets/toni-profile.jpeg" alt="Portrait von Toni Gansel">
-          <figcaption data-i18n="index.hero.figcaption">AI Engineering · Cybersecurity · Quality Engineering</figcaption>
-        </figure>
-        <div class="hero-content">
-          <h1 id="hero-title" data-i18n="index.hero.title">Toni Gansel</h1>
-          <p class="hero-role" data-i18n="index.hero.role">Test Engineer fuer Sicherheit, Performance &amp; AI-gestuetzte Automatisierung</p>
-          <p class="hero-copy" data-i18n="index.hero.copy">
-            Ich verbinde technische Umsetzung mit strategischem Qualitaetsmanagement,
-            arbeite in agilen, interdisziplinaeren Teams und baue schlanke,
-            risikoorientierte Testprozesse mit hohem Automatisierungsgrad.
-          </p>
-          <ul class="focus-chips" aria-label="Schwerpunkte">
-            <li data-i18n="index.hero.chip1">Application Security</li>
-            <li data-i18n="index.hero.chip2">Performance &amp; Last</li>
-            <li data-i18n="index.hero.chip3">Teststrategie</li>
-            <li data-i18n="index.hero.chip4">Risikobasiertes Testen</li>
-            <li data-i18n="index.hero.chip5">Threat Modeling</li>
-            <li data-i18n="index.hero.chip6">CI/CD-Automatisierung</li>
-          </ul>
-          <div class="hero-actions" aria-label="Kontaktoptionen">
-            <a class="button primary" href="https://de.linkedin.com/in/toni-gansel-814813245">LinkedIn</a>
-            <a class="button secondary" href="https://github.com/t0nigansel">GitHub</a>
-            <a class="button secondary" href="https://x.com/ToniGansel">X</a>
+    <main>
+      <section class="band hero">
+        <div class="wrap">
+          <div class="head">
+            <div>
+              <div class="status"><b></b><span data-i18n="index.status">Freelance · Remote-first für DE und EU</span></div>
+              <h1>Toni Gansel</h1>
+              <p class="role" data-i18n="index.role">Test Engineer für Sicherheit, Performance und AI-gestützte Automatisierung</p>
+            </div>
+            <div>
+              <p class="lede" data-i18n="index.lede">Ich verbinde technische Umsetzung mit strategischem Qualitätsmanagement: schlanke, risikobasierte Testprozesse mit hohem Automatisierungsgrad, für Systeme, die nicht ausfallen dürfen.</p>
+              <div class="cta">
+                <a class="btn main" href="https://de.linkedin.com/in/toni-gansel-814813245" data-i18n="index.cta.main">Projekt anfragen</a>
+                <a class="btn" href="#leistungen" data-i18n="index.cta.second">Leistungen ansehen</a>
+              </div>
+            </div>
+          </div>
+          <div class="fig" id="map" role="img" aria-label="Netzplan: AI Engineering, Cybersecurity und Quality Engineering laufen bei Toni Gansel zusammen"><svg id="mapsvg"></svg></div>
+          <div class="facts">
+            <div><strong data-i18n="index.f1.n">22+ Jahre</strong><span data-i18n="index.f1.t">in der IT: Entwicklung, Test, Security, AI</span></div>
+            <div><strong data-i18n="index.f2.n">3 Systeme</strong><span data-i18n="index.f2.t">bundesweit kritisch: ePA, Cell Broadcast, ALLEGRO</span></div>
+            <div><strong data-i18n="index.f3.n">46 Nachweise</strong><span data-i18n="index.f3.t">Zertifikate, Kurse und Badges</span></div>
+            <div><strong>Wolfsburg</strong><span data-i18n="index.f4.t">Basis, remote in DE und EU</span></div>
           </div>
         </div>
       </section>
 
-      <p class="under-construction" data-i18n="index.hero.underConstruction" style="display:block;width:min(980px,calc(100% - 18px));margin:0 auto 12px;">+++ Diese Homepage ist permanent im Umbau +++</p>
-
-      <section class="section vitals" id="fakten" aria-label="Fakten">
-        <div>
-          <p class="section-kicker" data-i18n="index.facts.kicker">Fakten</p>
-          <h2 data-i18n="index.facts.h2">Auf einen Blick</h2>
+      <section class="band" id="leistungen">
+        <div class="wrap">
+          <h2 data-i18n="index.svc.h2">Was ich für Ihr Team übernehme</h2>
+          <p class="lede" data-i18n="index.svc.p">Vier Linien, ein Ziel: Software, die hält, was sie verspricht. Ich steige dort ein, wo das Risiko am größten ist, und automatisiere, was sich wiederholt.</p>
+          <div class="svc">
+            <article style="--c:var(--blue)">
+              <h3>AI Engineering</h3>
+              <p data-i18n="index.svc.ai.p">AI dort einsetzen, wo sie hilft, und kontrollierbar halten.</p>
+              <ul><li data-i18n="index.svc.ai.1">Coding Agents im Team einführen</li><li data-i18n="index.svc.ai.2">LLM-Workflows bauen und prüfen</li><li data-i18n="index.svc.ai.3">AI-gestützte Testautomatisierung</li><li>LLM Red Teaming</li></ul>
+            </article>
+            <article style="--c:var(--red)">
+              <h3>Cybersecurity</h3>
+              <p data-i18n="index.svc.sec.p">Schwachstellen finden, bevor es andere tun.</p>
+              <ul><li>Threat Modeling</li><li>Application Security Testing</li><li data-i18n="index.svc.sec.3">Penetrationstests nach OWASP Top 10</li><li>Security Reviews</li></ul>
+            </article>
+            <article style="--c:var(--green)">
+              <h3>Quality Engineering</h3>
+              <p data-i18n="index.svc.qa.p">Risikobasiert testen, messbar berichten.</p>
+              <ul><li data-i18n="index.svc.qa.1">Teststrategie und Testkonzept</li><li data-i18n="index.svc.qa.2">API- und E2E-Tests</li><li data-i18n="index.svc.qa.3">Last- und Performancetests</li><li data-i18n="index.svc.qa.4">CI/CD-nahe QA und Reporting</li></ul>
+            </article>
+            <article style="--c:var(--amber)">
+              <h3>Agentic Tooling</h3>
+              <p data-i18n="index.svc.ag.p">Claude Code und Codex praxisnah für Ihr Team.</p>
+              <ul><li data-i18n="index.svc.ag.1">Analyse und Implementierung</li><li data-i18n="index.svc.ag.2">Testen und Dokumentieren</li><li data-i18n="index.svc.ag.3">Workshops und Pairing</li><li data-i18n="index.svc.ag.4">Onboarding von Juniors</li></ul>
+            </article>
+          </div>
         </div>
-        <dl class="facts">
-          <div>
-            <dt data-i18n="index.facts.role.dt">Rolle</dt>
-            <dd data-i18n="index.facts.role.dd">Senior Test Engineer</dd>
-          </div>
-          <div>
-            <dt data-i18n="index.facts.company.dt">Firma</dt>
-            <dd>SPIRIT-TESTING Software &amp; Services GmbH</dd>
-          </div>
-          <div>
-            <dt data-i18n="index.facts.location.dt">Standort</dt>
-            <dd>Wolfsburg</dd>
-          </div>
-          <div>
-            <dt data-i18n="index.facts.experience.dt">Erfahrung</dt>
-            <dd data-i18n="index.facts.experience.dd">22+ Jahre IT (Entwicklung, Test Engineering, Security, AI)</dd>
-          </div>
-          <div>
-            <dt data-i18n="index.facts.available.dt">Verfuegbar</dt>
-            <dd data-i18n="index.facts.available.dd">ab September 2026</dd>
-          </div>
-          <div>
-            <dt data-i18n="index.facts.contact.dt">Kontakt</dt>
-            <dd><a href="https://de.linkedin.com/in/toni-gansel-814813245">LinkedIn</a></dd>
-          </div>
-        </dl>
       </section>
 
-      <!-- ============ GREATEST HITS ============ -->
-      <section class="section greatest-hits" id="greatest-hits">
-        <h2 data-i18n="index.hits.h2">&gt;&gt;&gt; Systeme, die nicht ausfallen duerfen &lt;&lt;&lt;</h2>
-        <p class="subtitle">
-          <marquee behavior="alternate" scrollamount="3" data-i18n="index.hits.subtitle">
-            *** Kritische Infrastruktur. Echte Last. Echte Konsequenzen. ***
-          </marquee>
-        </p>
-
-        <div class="table-wrap">
-          <table class="hits" border="1" cellpadding="6" cellspacing="0">
-            <tr>
-              <th data-i18n="index.hits.th.system">System</th>
-              <th data-i18n="index.hits.th.carries">Was es traegt</th>
-              <th data-i18n="index.hits.th.did">Was ich gemacht habe</th>
-            </tr>
-            <tr>
-              <td><b>Elektronische Patientenakte (ePA)</b></td>
-              <td data-i18n="index.hits.row1.carries">Gesundheitsdaten aller gesetzlich Versicherten in DE</td>
-              <td data-i18n="index.hits.row1.did">Last- und Performancetests (JMeter, Kubernetes, Prometheus/Grafana)</td>
-            </tr>
-            <tr>
-              <td><b>Cell Broadcast</b></td>
-              <td data-i18n="index.hits.row2.carries">Bundesweites Warnsystem fuer Katastrophen und Gefahrenlagen</td>
-              <td data-i18n="index.hits.row2.did">Test Manager: Validierung der XML-Transformationen unter grossen Datenmengen, Tests mit fehlenden, manipulierten und typfremden Werten</td>
-            </tr>
-            <tr>
-              <td><b>ALLEGRO</b></td>
-              <td data-i18n="index.hits.row3.carries">Berechnung der Grundsicherung (ALG II) der Bundesagentur fuer Arbeit</td>
-              <td data-i18n="index.hits.row3.did">Tests zu Sicherheit, Performance, Usability und Barrierefreiheit</td>
-            </tr>
+      <section class="band tint" id="referenzen">
+        <div class="wrap ref">
+          <div>
+            <h2 data-i18n="index.ref.h2">Systeme, die nicht ausfallen dürfen</h2>
+            <p class="lede" data-i18n="index.ref.p">Ein Auszug aus Projekten, in denen Qualität und Sicherheit keine Nebensache sind.</p>
+            <div class="pills" aria-label="Auftraggeber">
+              <span>Volkswagen</span><span data-i18n="index.ref.c1">Bundesagentur für Arbeit</span><span>Deutsche Bundesbank</span><span data-i18n="index.ref.c2">Schulbehörde Hamburg</span><span data-i18n="index.ref.c3">Schulbehörde Schleswig-Holstein</span>
+            </div>
+          </div>
+          <table class="stack">
+            <thead><tr><th data-i18n="index.ref.th1">System</th><th data-i18n="index.ref.th2">Was es trägt</th><th data-i18n="index.ref.th3">Mein Beitrag</th></tr></thead>
+            <tbody>
+              <tr><td data-i18n="index.ref.epa.n">Elektronische Patientenakte (ePA)</td><td data-i18n="index.ref.epa.w">Gesundheitsdaten der gesetzlich Versicherten in Deutschland</td><td data-i18n="index.ref.epa.b">Last- und Performancetests mit JMeter, Kubernetes, Prometheus und Grafana</td></tr>
+              <tr><td>Cell Broadcast</td><td data-i18n="index.ref.cb.w">Bundesweites Warnsystem für Notfälle</td><td data-i18n="index.ref.cb.b">Testmanagement: Validierung von XML-Transformationen bei großen Datenmengen, Tests mit fehlenden, manipulierten und falsch typisierten Werten</td></tr>
+              <tr><td>ALLEGRO</td><td data-i18n="index.ref.al.w">Berechnung der Grundsicherung (ALG II) für die Bundesagentur für Arbeit</td><td data-i18n="index.ref.al.b">Security-, Performance-, Usability- und Barrierefreiheitstests</td></tr>
+            </tbody>
           </table>
-        </div>
-
-        <p class="kunden">
-          <b data-i18n="index.hits.clientsLabel">Auftraggeber u.a.:</b>
-          Volkswagen &middot; Schulbehoerden Hamburg &amp; Schleswig-Holstein &middot;
-          Bundesagentur fuer Arbeit &middot; Deutsche Bundesbank
-        </p>
-      </section>
-
-      <section class="section intro" id="leistungen">
-        <div>
-          <p class="section-kicker" data-i18n="index.services.kicker">Schwerpunkte</p>
-          <h2 data-i18n="index.services.h2">AI Engineering, Security und Qualitaet zusammen denken</h2>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <h3 data-i18n="index.services.card1.h3">AI Engineering</h3>
-            <p data-i18n="index.services.card1.p">
-              Praktische Arbeit mit Coding Agents, LLM-Workflows, AI-gestuetzter
-              Automatisierung und kontrollierbaren Entwicklungsprozessen.
-            </p>
-          </article>
-          <article class="service-card">
-            <h3 data-i18n="index.services.card2.h3">Cybersecurity</h3>
-            <p data-i18n="index.services.card2.p">
-              Threat Modeling, Application Security Testing, Security Reviews und
-              realistisches Denken ueber Angriffe, Risiken und Verantwortung.
-            </p>
-          </article>
-          <article class="service-card">
-            <h3 data-i18n="index.services.card3.h3">Quality Engineering</h3>
-            <p data-i18n="index.services.card3.p">
-              Teststrategie, Testautomatisierung, API- und E2E-Tests, CI/CD-nahe
-              Qualitaetssicherung und sauberes Reporting.
-            </p>
-          </article>
-          <article class="service-card">
-            <h3 data-i18n="index.services.card4.h3">Agentic Tooling</h3>
-            <p data-i18n="index.services.card4.p">
-              Viel Praxis mit Claude Code und Codex: nicht als Spielerei, sondern
-              als Werkzeug fuer Analyse, Implementierung, Tests und Dokumentation.
-            </p>
-          </article>
         </div>
       </section>
 
       <section class="band" id="profil">
-        <div class="profile-layout">
-          <div class="profile-copy">
-            <p class="section-kicker" data-i18n="index.profile.kicker">Profil</p>
-            <h2 data-i18n="index.profile.h2">AI-naher Quality Engineer mit Security-Hintergrund</h2>
-            <p data-i18n="index.profile.p">
-              Ich komme aus Softwareentwicklung, Test Engineering und Security Testing.
-              Heute liegt mein Schwerpunkt auf AI Engineering an der Schnittstelle zu
-              Qualitaet und Sicherheit.
-            </p>
+        <div class="wrap">
+          <h2 data-i18n="index.how.h2">Wie ich arbeite</h2>
+          <div class="how">
+            <div style="--c:var(--green)"><i></i><h3 data-i18n="index.how.1.h">Risikobasiert</h3><p data-i18n="index.how.1.p">Ich teste zuerst, was am meisten kosten würde, wenn es bricht.</p></div>
+            <div style="--c:var(--blue)"><i></i><h3 data-i18n="index.how.2.h">AI-praktisch</h3><p data-i18n="index.how.2.p">Agents müssen helfen und trotzdem kontrollierbar bleiben.</p></div>
+            <div style="--c:var(--green)"><i></i><h3 data-i18n="index.how.3.h">Automatisiert</h3><p data-i18n="index.how.3.p">Was sich wiederholt, läuft in der Pipeline.</p></div>
+            <div style="--c:var(--red)"><i></i><h3>Security-minded</h3><p data-i18n="index.how.4.p">Sicherheit ist Teil der Qualität, kein Anhang.</p></div>
+            <div style="--c:var(--amber)"><i></i><h3 data-i18n="index.how.5.h">Messbar</h3><p data-i18n="index.how.5.p">Ergebnisse, die Management und Entwicklung lesen können.</p></div>
+            <div style="--c:var(--blue)"><i></i><h3 data-i18n="index.how.6.h">Teamorientiert</h3><p data-i18n="index.how.6.p">Pairing, Reviews und Wissen, das im Team bleibt.</p></div>
           </div>
-          <dl class="facts">
+          <div class="split2">
             <div>
-              <dt data-i18n="index.profile.focus.dt">Fokus</dt>
-              <dd data-i18n="index.profile.focus.dd">Dort, wo Softwareentwicklung, Security und Qualitaet zusammenlaufen: Secure SDLC, Application Security Testing, Threat Modeling, Performance Engineering, Testautomatisierung und der kontrollierte Einsatz von Coding Agents - mit Fokus auf Systeme, bei denen Fehler echte Folgen haben.</dd>
+              <h3 data-i18n="index.tools.h">Womit ich arbeite</h3>
+              <div class="pills">
+                <span>Claude Code</span><span>Codex</span><span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>REST-APIs</span><span>Selenium</span><span>Cypress</span><span>Cucumber</span><span>Postman</span><span>Bruno</span><span>JUnit</span><span>JMeter</span><span>OWASP ZAP</span><span>Burp Suite</span><span>Nmap</span><span>SonarQube</span><span>Jenkins</span><span>GitLab CI</span><span>Docker</span><span>Kubernetes</span><span>Prometheus</span><span>Grafana</span><span>Jira</span><span>Zephyr Scale</span>
+              </div>
             </div>
             <div>
-              <dt data-i18n="index.profile.tools.dt">Tools</dt>
-              <dd data-i18n="index.profile.tools.dd">Vom AI-Coding-Agent ueber Test- und API-Automatisierung bis zu Security- und Lasttest-Werkzeugen. Die komplette Liste steht im CV unter "Womit ich arbeite".</dd>
+              <h3 data-i18n="index.done.h">Was ich praktisch gemacht habe</h3>
+              <ul class="done">
+                <li data-i18n="index.done.1">Claude Code und Codex für Testplanung, Codegenerierung und Ergebnisanalyse evaluiert</li>
+                <li data-i18n="index.done.2">API-, E2E- und Regressionstests gebaut und in GitLab- und Jenkins-Pipelines integriert</li>
+                <li data-i18n="index.done.3">Penetrationstests nach OWASP Top 10 mit ZAP, Burp Suite und Nessus durchgeführt</li>
+                <li data-i18n="index.done.4">Projektweite Teststrategien entworfen, u. a. für eine API der Telematikinfrastruktur</li>
+                <li data-i18n="index.done.5">JMeter-Lasttests auf Kubernetes geplant und ausgewertet</li>
+                <li data-i18n="index.done.6">Junior-Tester eingearbeitet und Kurse zu AppSec und Testing gegeben</li>
+              </ul>
             </div>
-            <div>
-              <dt data-i18n="index.profile.approach.dt">Arbeitsweise</dt>
-              <dd data-i18n="index.profile.approach.dd">Ich beginne mit dem Risiko, nicht mit dem Tool, und automatisiere, was sich wiederholt. Die ausfuehrliche Denkweise steht im CV unter "Wie ich denke".</dd>
-            </div>
-          </dl>
+          </div>
         </div>
       </section>
 
-      <section class="section cv-section" id="cv">
-        <div>
-          <p class="section-kicker" data-i18n="index.cv.kicker">Curriculum Vitae</p>
-          <h2 data-i18n="index.cv.h2">Grob genug fuers Web. Konkret genug fuer Vertrauen</h2>
-          <p class="privacy-note" data-i18n="index.cv.intro">
-            Mehr als zwei Jahrzehnte Praxis zwischen Entwicklung, Test Engineering,
-            Security Testing und Automatisierung. Heute liegt mein Schwerpunkt dort,
-            wo AI-gestuetzte Softwareentwicklung, Cybersecurity und Quality
-            Engineering zusammenlaufen.
-          </p>
+      <section class="band tint" id="projekte">
+        <div class="wrap">
+          <h2 data-i18n="index.proj.h2">Was ich selbst baue</h2>
+          <p class="lede" data-i18n="index.proj.p">Eigene Produkte, entwickelt mit Claude Code und Codex und mit demselben Anspruch an Qualität und Sicherheit wie Kundenprojekte.</p>
+          <div class="proj">
+            <a class="card" href="https://www.cvkit.io" target="_blank" rel="noopener">
+              <span class="live">Live</span>
+              <h3>CVKit</h3>
+              <p data-i18n="index.proj.cvkit">Lebensläufe in mehreren Varianten pflegen, auf Stellenausschreibungen zuschneiden und als PDF mit eigenen Vorlagen erzeugen.</p>
+              <span class="url">cvkit.io</span>
+              <svg viewBox="0 0 100 100" aria-hidden="true"><rect x="22" y="12" width="56" height="74" rx="6" fill="none" stroke="#0a5cff" stroke-width="8"/><path d="M34 34h32M34 50h32M34 66h18" stroke="#0a5cff" stroke-width="7" stroke-linecap="round"/></svg>
+            </a>
+            <a class="card" href="https://www.faktio.net" target="_blank" rel="noopener">
+              <span class="live">Live</span>
+              <h3>faktio</h3>
+              <p data-i18n="index.proj.faktio">Rechnungen, Belege, Kunden und Steuern an einem Ort. Schlanke Buchhaltung für Freelancer.</p>
+              <span class="url">faktio.net</span>
+              <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M24 12h52v76l-9-7-9 7-8-7-9 7-8-7-9 7z" fill="none" stroke="#00a05a" stroke-width="8" stroke-linejoin="round"/><path d="M36 36h28M36 52h28" stroke="#00a05a" stroke-width="7" stroke-linecap="round"/></svg>
+            </a>
+          </div>
         </div>
-        <div class="cv-board">
-          <article class="cv-box">
-            <h3 data-i18n="index.cv.box1.h3">Was ich praktisch gemacht habe</h3>
-            <ul>
-              <li data-i18n="index.cv.box1.li1">KI-gestuetzte Werkzeuge wie Claude Code und Codex fuer Testplanung, Codegenerierung und Auswertung von Testergebnissen erprobt und ihren Mehrwert und ihre Grenzen bewertet (EPA, RISE).</li>
-              <li data-i18n="index.cv.box1.li2">Automatisierte API-Tests (SoapUI, Postman, Bruno), E2E-Tests (Cypress, Cucumber) und Regressionstests aufgebaut und in GitLab- und Jenkins-Pipelines integriert (TI-Portal, HSK API Tests, school-SH).</li>
-              <li data-i18n="index.cv.box1.li3">Penetrationstests nach OWASP Top 10 mit OWASP ZAP, Burp Suite und Nessus durchgefuehrt und Schwachstellen nach Schweregrad klassifiziert (Pentest, Sogeti NL).</li>
-              <li data-i18n="index.cv.box1.li4">Projektweite Teststrategien und Testkonzepte konzipiert, u.a. fuer eine Telematikinfrastruktur-API (TMS) und die Schulverwaltungen School-SH und HSMS.</li>
-              <li data-i18n="index.cv.box1.li5">Junior Tester in die Testautomatisierung eingearbeitet (Pair Programming, Code Reviews, TI-Portal) und projektbegleitende Schulungen zu Application Security und Testing gehalten (school-SH).</li>
-              <li data-i18n="index.cv.box1.li6">Last- und Performancetests mit JMeter auf Kubernetes geplant und ausgewertet (RISE).</li>
+      </section>
+
+      <section class="band" id="werdegang">
+        <div class="wrap split2" style="margin-top:0">
+          <div>
+            <h2 data-i18n="index.tl.h2">Werdegang</h2>
+            <p class="lede" data-i18n="index.tl.p">Von der JEE-Entwicklung über Penetrationstests bis zu Coding Agents: Jede Station hat die nächste möglich gemacht.</p>
+            <ol class="tl">
+              <li class="now"><time data-i18n="index.tl.1.t">2026 – heute</time><b>SPIRIT-TESTING Software &amp; Services</b><p data-i18n="index.tl.1.p">Test Engineer: Softwareentwicklung mit AI-Tools, Security- und Lasttests</p></li>
+              <li><time>2024 – 2026</time><b>RISE GmbH</b><p data-i18n="index.tl.2.p">Test Engineer: Performance- und E2E-Tests verteilter Systeme, Lasttest-Frameworks auf Kubernetes, Mentoring</p></li>
+              <li><time>2018 – 2024</time><b data-i18n="index.tl.3.b">Freiberufler</b><p data-i18n="index.tl.3.p">Test Engineer: risikobasierte Teststrategien, Security- und Lasttests, CI/CD-nahe QA</p></li>
+              <li><time>2013 – 2018</time><b>Sogeti Deutschland</b><p data-i18n="index.tl.4.p">Test Engineer: Penetrations- und Regressionstests, Koordination von Testteams, Fachpublikationen</p></li>
+              <li><time>2012 – 2013</time><b>ITC Automotive</b><p data-i18n="index.tl.5.p">Softwareentwickler: JEE-Entwicklung, Performanceoptimierung</p></li>
+              <li><time>2011 – 2012</time><b>Corporate Planning</b><p data-i18n="index.tl.6.p">Test Engineer: keyword-basierte und manuelle Tests</p></li>
+              <li><time>2004 – 2006</time><b>Logica CMG</b><p data-i18n="index.tl.7.p">Softwareentwickler: JEE, Build-Automatisierung, Serveradministration</p></li>
+            </ol>
+          </div>
+          <div id="zertifikate">
+            <h2 data-i18n="index.cert.h2">Zertifikate</h2>
+            <p class="lede" data-i18n="index.cert.p">Die neun wichtigsten von 46 Nachweisen, von ISTQB bis Anthropic.</p>
+            <ul class="certs">
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ClaudeCertifiedArchitect.pdf">Claude Certified Architect – Foundations</a><span>Anthropic</span><time>08/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_AI.pdf">ISTQB Certified Tester – AI Testing</a><span>iSQI</span><time>07/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_GenAI.pdf">ISTQB Certified Tester – Testing with Generative AI</a><span>iSQI</span><time>04/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/AgenticAiDevelopmentAndSecurity.pdf">Agentic AI Development &amp; Security</a><span>Coursera</span><time>03/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GenerativeAiLeader.pdf">Generative AI Leader</a><span>Google</span><time>11/2025</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/Microsoft_Azure_AI.pdf">Azure AI Fundamentals (AI-900)</a><span>Microsoft</span><time>11/2023</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GoogleCybersecurity.pdf">Google Cybersecurity Specialization</a><span>Google</span><time>10/2023</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_Security.pdf">ISTQB Advanced Level Security Tester</a><span>iSQI</span><time>03/2019</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_TestAnalayst.pdf">ISTQB Advanced Level Technical Test Analyst</a><span>German Testing Board</span><time>02/2019</time></li>
             </ul>
-          </article>
-
-          <article class="cv-box">
-            <h3 data-i18n="index.cv.box2.h3">Womit ich arbeite</h3>
-            <p data-i18n="index.cv.box2.p1">
-              Claude Code, Codex, Python, Java, JavaScript, TypeScript, SQL,
-              REST-APIs, Selenium, Cypress, Cucumber, Postman, Bruno, JUnit,
-              JMeter, OWASP ZAP, Burp Suite, Nmap, SonarQube, Jenkins, GitLab CI,
-              Docker, Kubernetes, Prometheus, Grafana, Jira und Zephyr Scale.
-            </p>
-          </article>
-
-          <article class="cv-box">
-            <h3 data-i18n="index.cv.box3.h3">Wie ich denke</h3>
-            <ul>
-              <li data-i18n="index.cv.box3.li1">Risikobasiert: Nicht alles testen, sondern das Richtige zuerst.</li>
-              <li data-i18n="index.cv.box3.li2">AI-praktisch: Agents muessen helfen, aber pruefbar und steuerbar bleiben.</li>
-              <li data-i18n="index.cv.box3.li3">Automatisiert: Tests und Workflows sollen wiederholbar, wartbar und pipelinefaehig sein.</li>
-              <li data-i18n="index.cv.box3.li4">Sicherheitsnah: Qualitaet endet nicht bei gruener UI.</li>
-              <li data-i18n="index.cv.box3.li5">Messbar: Performance, Stabilitaet und Befunde brauchen Daten statt Bauchgefuehl.</li>
-              <li data-i18n="index.cv.box3.li6">Teamnah: Gute QA hilft Entwicklung, Produkt und Betrieb gleichzeitig.</li>
-            </ul>
-          </article>
-
-          <article class="cv-box">
-            <h3 data-i18n="index.cv.box4.h3">Nachweise ohne Lebenslauf-Krimi</h3>
-            <p data-i18n="index.cv.box4.p1">
-              Zertifizierungen und Weiterbildungen in Softwaretesting, Scrum,
-              Cybersecurity, Application Security, Generative AI, AI Agents,
-              LLM Red Teaming, Azure AI, Data Engineering und UX.
-            </p>
-            <p data-i18n="index.cv.box4.p2">
-              Dazu Erfahrung mit ISTQB-, OWASP- und BSI-nahen Vorgehensweisen,
-              plus viele Jahre Praxis zwischen Entwicklung, Testmanagement,
-              Security Testing, Performance Engineering und DevSecOps.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <!-- ============ TIMELINE ============ -->
-      <section class="section timeline-section" id="werdegang">
-        <div>
-          <p class="section-kicker" data-i18n="index.timeline.kicker">Werdegang</p>
-          <h2 data-i18n="index.timeline.h2">Wo ich war, was ich getan habe</h2>
-        </div>
-        <div class="timeline">
-          <div class="timeline-item">
-            <span class="timeline-period" data-i18n="index.timeline.item1.period">2026&ndash;heute</span>
-            <span class="timeline-company">SPIRIT-TESTING Software &amp; Services GmbH</span>
-            <span class="timeline-desc" data-i18n="index.timeline.item1.desc">Test Engineer - Softwareentwicklung mit AI-Tools, Sicherheits- und Lasttests</span>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-period">2024&ndash;2026</span>
-            <span class="timeline-company">RISE GmbH</span>
-            <span class="timeline-desc" data-i18n="index.timeline.item2.desc">Test Engineer - Performance- und E2E-Tests verteilter Systeme, Lasttest-Frameworks auf Kubernetes, Mentoring</span>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-period">2018&ndash;2024</span>
-            <span class="timeline-company" data-i18n="index.timeline.freelance">Freiberufler</span>
-            <span class="timeline-desc" data-i18n="index.timeline.item3.desc">Test Engineer - risikobasierte Teststrategien, Security- und Lasttests, CI/CD-nahe Qualitaetssicherung</span>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-period">2013&ndash;2018</span>
-            <span class="timeline-company">Sogeti Deutschland</span>
-            <span class="timeline-desc" data-i18n="index.timeline.item4.desc">Test Engineer - Penetrations- und Regressionstests, Koordination von Testteams, Fachpublikationen</span>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-period">2012&ndash;2013</span>
-            <span class="timeline-company">ITC Automotive</span>
-            <span class="timeline-desc" data-i18n="index.timeline.item5.desc">Softwareentwickler - JEE-Entwicklung, Performance-Optimierung</span>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-period">2011&ndash;2012</span>
-            <span class="timeline-company">Corporate Planning</span>
-            <span class="timeline-desc" data-i18n="index.timeline.item6.desc">Test Engineer - Keyword-basierte Tests, manuelle Tests</span>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-period">2004&ndash;2006</span>
-            <span class="timeline-company">Logica CMG</span>
-            <span class="timeline-desc" data-i18n="index.timeline.item7.desc">Softwareentwickler - JEE-Entwicklung, Build-Automatisierung, Serveradministration</span>
+            <a class="link" href="certifications.html" data-i18n="index.cert.all">Alle Zertifikate ansehen</a>
           </div>
         </div>
       </section>
 
-      <section class="section split" id="projekte">
-        <div>
-          <p class="section-kicker" data-i18n="index.projectsTeaser.kicker">Projekte</p>
-          <h2 data-i18n="index.projectsTeaser.h2">Was ich selbst baue</h2>
-        </div>
-        <div class="article-list teaser-list">
-          <p data-i18n="index.projectsTeaser.p">
-            Eigene Produkte, gebaut mit AI-Tools und mit dem Anspruch, dass sie
-            im Alltag wirklich funktionieren: CVKit, faktio und mehr, das noch kommt.
-          </p>
-          <a class="button primary" href="projects.html" data-i18n="index.projectsTeaser.btn">Alle Projekte anzeigen</a>
-        </div>
-      </section>
-
-      <section class="section split" id="zertifikate">
-        <div>
-          <p class="section-kicker" data-i18n="index.certsTeaser.kicker">Zertifizierungen</p>
-          <h2 data-i18n="index.certsTeaser.h2">AI, Security, Testing und ein bisschen Papierkrieg</h2>
-        </div>
-        <div class="article-list teaser-list">
-          <p data-i18n="index.certsTeaser.p">
-            Die Liste reicht von Claude Code, Coding Agents und LLM Red Teaming
-            bis zu ISTQB, Secure Software Engineering, Cybersecurity und Scrum.
-          </p>
-          <a class="button primary" href="certifications.html" data-i18n="index.certsTeaser.btn">Alle Zertifikate anzeigen</a>
+      <section class="band tint" id="artikel">
+        <div class="wrap">
+          <h2 data-i18n="index.art.h2">Fachartikel</h2>
+          <p class="lede" data-i18n="index.art.p">Ich schreibe über AI, Security und Quality Engineering, als Fachartikel und regelmäßig auf LinkedIn.</p>
+          <div class="arts">
+            <a href="https://github.com/t0nigansel/Fachartikel/blob/main/How_To_Test_AI.pdf">How To Test AI</a>
+            <a href="https://github.com/t0nigansel/Fachartikel/blob/main/DieKinderDesTalos.pdf">Die Kinder des Talos</a>
+            <a href="https://github.com/t0nigansel/Fachartikel/blob/main/Security_Jetzt_Erst_Recht.pdf">Security: Jetzt erst recht</a>
+            <a href="https://github.com/t0nigansel/Fachartikel/blob/main/Sicherheit_Zugpferd.pdf">Sicherheit als Zugpferd</a>
+            <a href="https://github.com/t0nigansel/Fachartikel/blob/main/IT_Projekte_im_Saldo.pdf">IT-Projekte im Saldo</a>
+          </div>
+          <a class="link" href="articles.html" data-i18n="index.art.all">Alle Artikel, inklusive 60 LinkedIn-Beiträge</a>
         </div>
       </section>
 
-      <section class="section split article-teaser" id="artikel">
-        <div>
-          <p class="section-kicker" data-i18n="index.articlesTeaser.kicker">Artikel</p>
-          <h2 data-i18n="index.articlesTeaser.h2">Texte zu AI, Security, Gesellschaft und Softwarequalitaet</h2>
-        </div>
-        <div class="article-list teaser-list">
-          <p data-i18n="index.articlesTeaser.p">
-            LinkedIn-Artikel, Fachartikel-PDFs und Fachpublikationen - bis zurueck in
-            die Sogeti-Zeit. Die komplette Liste liegt auf einer eigenen Seite.
-          </p>
-          <a class="button primary" href="articles.html" data-i18n="index.articlesTeaser.btn">Alle Artikel anzeigen</a>
-        </div>
-      </section>
-
-      <section class="contact-band" id="kontakt">
-        <div>
-          <p class="section-kicker" data-i18n="index.contact.kicker">Kontakt</p>
-          <h2 data-i18n="index.contact.h2">Lust auf AI Engineering mit Bodenhaftung?</h2>
-        </div>
-        <div class="contact-actions">
-          <p class="contact-copy" data-i18n="index.contact.p">
-            AI Engineering, Cybersecurity oder Quality Engineering? Schreib mir auf LinkedIn.
-          </p>
-          <p class="contact-copy" data-i18n="index.contact.availability">
-            Remote-first verfuegbar fuer Unternehmen in DE und EU.
-          </p>
-          <a class="button primary" href="https://de.linkedin.com/in/toni-gansel-814813245" data-i18n="index.contact.btnPrimary">Auf LinkedIn schreiben</a>
-          <a class="button secondary" href="https://github.com/t0nigansel" data-i18n="index.contact.btnGithub">GitHub-Projekte ansehen</a>
+      <section class="band contact" id="kontakt">
+        <div class="wrap">
+          <div>
+            <h2 data-i18n="index.contact.h2">Lust auf AI Engineering mit Bodenhaftung?</h2>
+            <p data-i18n="index.contact.p">Erzählen Sie mir kurz, was Ihr System leisten muss und wo es weh tut. Remote-first für Unternehmen in Deutschland und der EU.</p>
+          </div>
+          <div class="cta">
+            <a class="btn main" href="https://de.linkedin.com/in/toni-gansel-814813245" data-i18n="index.contact.li">Auf LinkedIn schreiben</a>
+            <a class="btn" href="https://github.com/t0nigansel" data-i18n="index.contact.gh">GitHub-Projekte ansehen</a>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="foot">
       <span>&copy; 2026 Toni Gansel</span>
-      <span class="badge">HTML 4.01-ish</span>
-      <span class="badge">No Frames!</span>
-      <a href="https://de.linkedin.com/in/toni-gansel-814813245">LinkedIn</a>
-      <a href="https://github.com/t0nigansel">GitHub</a>
-      <a href="https://x.com/ToniGansel">X</a>
-      <a href="https://github.com/t0nigansel/t0nigansel.github.io">GitHub Repository</a>
+      <nav aria-label="Weitere Links">
+        <a href="https://de.linkedin.com/in/toni-gansel-814813245">LinkedIn</a>
+        <a href="https://github.com/t0nigansel">GitHub</a>
+        <a href="https://x.com/ToniGansel">X</a>
+        <a href="bookmarks.html" data-i18n="nav.bookmarks">Lesezeichen</a>
+        <a href="retro/" data-i18n="footer.retro">Retro-Version (Web 1.0)</a>
+      </nav>
     </footer>
+
     <script src="i18n.js"></script>
+    <script>
+    {
+      const L={
+        de:{st:[['Coding Agents','LLM-Workflows','Claude Code & Codex'],['Threat Modeling','AppSec-Tests','OWASP-Pentests'],['Teststrategie','Last & Performance','CI/CD-Automatisierung']],hub:'Freelance',sub:'Umsteigen hier',alt:'Portrait von Toni Gansel'},
+        en:{st:[['Coding agents','LLM workflows','Claude Code & Codex'],['Threat modeling','AppSec testing','OWASP pentests'],['Test strategy','Load & performance','CI/CD automation']],hub:'Freelance',sub:'Change here',alt:'Portrait of Toni Gansel'}
+      };
+      const names=['AI Engineering','Cybersecurity','Quality Engineering'],cols=['var(--blue)','var(--red)','var(--green)'],tags=['AI','SEC','QA'];
+      const s=document.getElementById('mapsvg');
+      const draw=()=>{
+        const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+        const t=L[document.documentElement.lang]||L.de,narrow=W<620;
+        const hubX=narrow?W*0.66:W*0.78,hubY=H*0.5,gap=narrow?H*0.27:H*0.3,sw=narrow?10:14,r=narrow?34:48;
+        const ys=[hubY-gap,hubY,hubY+gap];
+        let o=`<defs><clipPath id="face"><circle cx="${hubX}" cy="${hubY}" r="${r-6}"/></clipPath></defs>`;
+        o+=`<path d="M${hubX} ${hubY}H${W+20}" stroke="var(--line)" stroke-width="${sw+4}"/>`;
+        ys.forEach((y,i)=>{
+          const dy=Math.abs(hubY-y),bx=hubX-dy-30;
+          o+=`<path d="M-20 ${y}H${bx}L${bx+dy} ${hubY}H${hubX}" fill="none" stroke="${cols[i]}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+          const st=narrow?t.st[i].slice(0,1):(W<1050?t.st[i].slice(0,2):t.st[i]);
+          const x0=narrow?W*0.3:Math.max(W*0.3,270),x1=bx-(narrow?10:60);
+          st.forEach((n,k)=>{
+            const x=st.length>1?x0+(x1-x0)*k/(st.length-1):(x0+x1)/2;
+            o+=`<circle cx="${x}" cy="${y}" r="${sw*0.75}" fill="var(--bg)" stroke="var(--line)" stroke-width="4"/>`;
+            o+=`<text x="${x}" y="${y+(i==2?sw+22:-sw-8)}" text-anchor="middle" font-size="${narrow?13:15}" font-weight="500">${n}</text>`;
+          });
+          const lx=narrow?8:16;
+          o+=`<rect x="${lx}" y="${y-13}" width="34" height="26" rx="13" fill="${cols[i]}"/><text x="${lx+17}" y="${y+5}" text-anchor="middle" font-size="12" font-weight="800" style="fill:#fff;stroke:none">${tags[i]}</text>`;
+          if(!narrow)o+=`<text x="58" y="${y+(i==2?sw+22:-sw-8)}" font-size="15" font-weight="800">${names[i]}</text>`;
+        });
+        o+=`<circle class="train" r="${sw*0.45}" fill="#fff" stroke="var(--line)" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite" path="M-20 ${ys[0]}H${hubX-gap-30}L${hubX-30} ${hubY}H${hubX-r}"/></circle>`;
+        o+=`<circle cx="${hubX}" cy="${hubY}" r="${r}" fill="var(--bg)" stroke="var(--line)" stroke-width="${narrow?7:9}"/>`;
+        o+=`<image href="assets/toni-profile.jpeg" x="${hubX-r+6}" y="${hubY-r+6}" width="${2*r-12}" height="${2*r-12}" preserveAspectRatio="xMidYMid slice" clip-path="url(#face)"><title>${t.alt}</title></image>`;
+        o+=`<text x="${hubX+r+8}" y="${hubY-sw-26}" font-size="${narrow?14:17}" font-weight="800">${t.hub}</text>`;
+        o+=`<text x="${hubX+r+8}" y="${hubY-sw-8}" font-size="${narrow?13:14}" style="fill:var(--soft)">${t.sub}</text>`;
+        s.innerHTML=o;
+        document.querySelectorAll('.stack tbody td').forEach(td=>{td.dataset.l=td.closest('table').rows[0].cells[td.cellIndex].textContent});
+      };
+      const ro=new ResizeObserver(draw);ro.observe(s);
+      const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    }
+    </script>
   </body>
 </html>

@@ -8,11 +8,7 @@
     <meta name="description" content="Eigene Projekte von Toni Gansel: CVKit, faktio und weitere Tools.">
     <meta name="author" content="Toni Gansel">
     <link rel="canonical" href="https://www.tgansel.com/projects.html">
-
-    <!-- === Favicons === -->
-    <link rel="icon" href="assets/favicon-magenta.ico" sizes="any">
-    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-magenta-48.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-magenta-180.png">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
     <!-- === Crawler-Steuerung === -->
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -35,40 +31,30 @@
     <meta name="twitter:image" content="https://www.tgansel.com/assets/toni-profile.jpeg">
 
     <!-- === Darstellung === -->
-    <meta name="theme-color" content="#ff00ff">
+    <meta name="theme-color" content="#0a5cff">
 
-    <!-- === Retro-Würze (rein dekorativ) === -->
-    <meta name="generator" content="Hand-coded, HTML 4.01-ish, No Frames">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body data-page="proj">
-    <div class="top-strip">
-      <marquee behavior="alternate" scrollamount="7" data-i18n="proj.marquee">*** Projekte !!! Selbst gebaut !!! Frisch aus dem Editor !!! Bitte ins Gaestebuch eintragen ***</marquee>
-    </div>
-    <header class="site-header" aria-label="Hauptnavigation">
-      <div class="lang-switcher" role="group" aria-label="Sprache / Language">
-        <button type="button" class="lang-btn" data-lang="de" aria-label="Deutsch">
-          <img src="assets/flag-de.svg" alt="Deutsch">
-        </button>
-        <button type="button" class="lang-btn" data-lang="en" aria-label="English">
-          <img src="assets/flag-gb.svg" alt="English">
-        </button>
+    <header class="top">
+      <div class="nav">
+        <a class="logo" href="index.html"><i>TG</i>Toni Gansel</a>
+        <nav aria-label="Hauptnavigation">
+          <a href="index.html#leistungen" data-i18n="nav.services">Leistungen</a>
+          <a href="index.html#referenzen" data-i18n="nav.refs">Referenzen</a>
+          <a href="projects.html" data-i18n="nav.projects" aria-current="page">Projekte</a>
+          <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
+          <a href="articles.html" data-i18n="nav.articles">Artikel</a>
+          <a href="index.html#kontakt" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Sprache / Language">
+          <button type="button" class="lang-btn" data-lang="de">DE</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
       </div>
-      <a class="brand" href="index.html" aria-label="Toni Gansel">
-        <img class="brand-logo" src="assets/logo-tg.svg" alt="">
-        <span>Toni Gansel</span>
-      </a>
-      <nav class="nav-links">
-        <a href="index.html#leistungen" data-i18n="nav.services">Leistungen</a>
-        <a href="index.html#profil" data-i18n="nav.profile">Profil</a>
-        <a href="index.html#cv" data-i18n="nav.cv">CV</a>
-        <a href="projects.html" data-i18n="nav.projects">Projekte</a>
-        <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
-        <a href="articles.html" data-i18n="nav.articles">Artikel</a>
-        <a href="bookmarks.html" data-i18n="nav.bookmarks">Lesezeichen</a>
-        <a href="index.html#kontakt" data-i18n="nav.contact">Kontakt</a>
-      </nav>
     </header>
 
     <main>
@@ -112,11 +98,15 @@
       </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="foot">
       <span>&copy; 2026 Toni Gansel</span>
-      <span class="badge">Self-made!</span>
-      <span class="badge">Under Construction!</span>
-      <a href="index.html" data-i18n="footer.backHome">Zurueck zur Startseite</a>
+      <nav aria-label="Weitere Links">
+        <a href="https://de.linkedin.com/in/toni-gansel-814813245">LinkedIn</a>
+        <a href="https://github.com/t0nigansel">GitHub</a>
+        <a href="https://x.com/ToniGansel">X</a>
+        <a href="bookmarks.html" data-i18n="nav.bookmarks">Lesezeichen</a>
+        <a href="retro/" data-i18n="footer.retro">Retro-Version (Web 1.0)</a>
+      </nav>
     </footer>
     <script src="i18n.js"></script>
   </body>

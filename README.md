@@ -4,6 +4,10 @@ Personal website of Toni Gansel, hosted on Cloudflare Workers (static assets).
 
 The site is intentionally static: edit the HTML files, `styles.css` and `i18n.js`.
 
+Design: a transit map. Three lines (AI blue, security red, quality green) meet at
+the portrait on the home page; colours and type (Figtree) live in `styles.css`.
+The original Web 1.0 version is kept unchanged under `retro/` (noindex).
+
 ## Deploy
 
 ```sh
@@ -18,6 +22,7 @@ Cloudflare redirect rule). Files listed in `.assetsignore` are not uploaded.
 
 Add another `<article class="service-card project-card">` to `projects.html`
 and its texts to `i18n.js` under `proj.<name>.*` (both `de` and `en`).
+On the home page, add a `.card` in the `#projekte` section with `index.proj.<name>`.
 
 ## Local preview
 

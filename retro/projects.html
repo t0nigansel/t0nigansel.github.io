@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <!-- === Basis === -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projekte | Toni Gansel</title>
+    <meta name="description" content="Eigene Projekte von Toni Gansel: CVKit, faktio und weitere Tools.">
+    <meta name="author" content="Toni Gansel">
+
+    <!-- === Favicons === -->
+    <link rel="icon" href="../assets/favicon-magenta.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon-magenta-48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon-magenta-180.png">
+
+    <!-- === Crawler-Steuerung === -->
+    <meta name="robots" content="noindex, follow">
+    <meta name="language" content="de">
+
+    <!-- === Open Graph (LinkedIn, Facebook, Slack-Previews) === -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:site_name" content="Toni Gansel">
+    <meta property="og:title" content="Projekte | Toni Gansel">
+    <meta property="og:description" content="Eigene Produkte, gebaut mit AI-Tools: CVKit, faktio und mehr.">
+    <meta property="og:url" content="https://www.tgansel.com/projects.html">
+    <meta property="og:image" content="https://www.tgansel.com/assets/toni-profile.jpeg">
+    <meta property="og:image:alt" content="Portrait von Toni Gansel">
+
+    <!-- === Twitter / X Card === -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Projekte | Toni Gansel">
+    <meta name="twitter:description" content="Eigene Produkte, gebaut mit AI-Tools: CVKit, faktio und mehr.">
+    <meta name="twitter:image" content="https://www.tgansel.com/assets/toni-profile.jpeg">
+
+    <!-- === Darstellung === -->
+    <meta name="theme-color" content="#ff00ff">
+
+    <!-- === Retro-Würze (rein dekorativ) === -->
+    <meta name="generator" content="Hand-coded, HTML 4.01-ish, No Frames">
+
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-page="proj">
+    <div class="top-strip">
+      <marquee behavior="alternate" scrollamount="7" data-i18n="proj.marquee">*** Projekte !!! Selbst gebaut !!! Frisch aus dem Editor !!! Bitte ins Gaestebuch eintragen ***</marquee>
+    </div>
+    <header class="site-header" aria-label="Hauptnavigation">
+      <div class="lang-switcher" role="group" aria-label="Sprache / Language">
+        <button type="button" class="lang-btn" data-lang="de" aria-label="Deutsch">
+          <img src="../assets/flag-de.svg" alt="Deutsch">
+        </button>
+        <button type="button" class="lang-btn" data-lang="en" aria-label="English">
+          <img src="../assets/flag-gb.svg" alt="English">
+        </button>
+      </div>
+      <a class="brand" href="index.html" aria-label="Toni Gansel">
+        <img class="brand-logo" src="../assets/logo-tg.svg" alt="">
+        <span>Toni Gansel</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#leistungen" data-i18n="nav.services">Leistungen</a>
+        <a href="index.html#profil" data-i18n="nav.profile">Profil</a>
+        <a href="index.html#cv" data-i18n="nav.cv">CV</a>
+        <a href="projects.html" data-i18n="nav.projects">Projekte</a>
+        <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
+        <a href="articles.html" data-i18n="nav.articles">Artikel</a>
+        <a href="bookmarks.html" data-i18n="nav.bookmarks">Lesezeichen</a>
+        <a href="index.html#kontakt" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section article-page">
+        <div>
+          <p class="section-kicker" data-i18n="proj.intro.kicker">Projekte</p>
+          <h1 data-i18n="proj.intro.h1">Was ich selbst baue.</h1>
+          <p class="hero-copy" data-i18n="proj.intro.p">
+            Eigene Produkte, entstanden mit Claude Code und Codex - mit demselben
+            Anspruch an Qualitaet und Sicherheit wie im Kundenprojekt.
+            Die Liste waechst.
+          </p>
+        </div>
+      </section>
+
+      <!-- Neues Projekt: ein weiteres <article class="service-card project-card"> anhaengen
+           und die Texte in i18n.js (de + en) unter proj.<name>.* ergaenzen. -->
+      <section class="section cert-section">
+        <div>
+          <p class="section-kicker" data-i18n="proj.list.kicker">Live</p>
+          <h2 data-i18n="proj.list.h2">Online und benutzbar.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card project-card">
+            <h3><a href="https://www.cvkit.io" target="_blank" rel="noopener">CVKit</a></h3>
+            <p data-i18n="proj.cvkit.p">
+              Lebenslaeufe in mehreren Varianten pflegen, auf Stellen zuschneiden
+              und mit eigenen Templates als PDF erzeugen.
+            </p>
+            <a class="button secondary" href="https://www.cvkit.io" target="_blank" rel="noopener">www.cvkit.io</a>
+          </article>
+          <article class="service-card project-card">
+            <h3><a href="https://www.faktio.net" target="_blank" rel="noopener">faktio</a></h3>
+            <p data-i18n="proj.faktio.p">
+              Rechnungen, Belege, Kunden und Steuern an einem Ort -
+              schlanke Buchhaltung fuer Selbststaendige.
+            </p>
+            <a class="button secondary" href="https://www.faktio.net" target="_blank" rel="noopener">www.faktio.net</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 Toni Gansel</span>
+      <span class="badge">Self-made!</span>
+      <span class="badge">Under Construction!</span>
+      <a href="index.html" data-i18n="footer.backHome">Zurueck zur Startseite</a>
+    </footer>
+    <script src="i18n.js"></script>
+  </body>
+</html>
