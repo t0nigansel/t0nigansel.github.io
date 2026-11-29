@@ -87,6 +87,7 @@
       "index.proj.faktio": "Rechnungen, Belege, Kunden und Steuern an einem Ort. Schlanke Buchhaltung für Freelancer.",
       "index.proj.civde": "Deutschland als Strategiespiel: alle Kreise, 195 Städte und echte Wirtschaftsdaten auf einer Hex-Karte, nach usaciv von Andrej Karpathy.",
       "index.proj.zuloni": "Software für die Hausverwaltung, mit Lesezugang für KI-Assistenten über MCP.",
+      "index.proj.planets": "Das Sonnensystem in 3D zum Durchfliegen: Planeten, Monde und Zwergplaneten, dazu Sterne, Exoplaneten und Schwarze Löcher.",
       "index.tl.h2": "Werdegang",
       "index.tl.p": "Von der JEE-Entwicklung über Penetrationstests bis zu Coding Agents: Jede Station hat die nächste möglich gemacht.",
       "index.tl.1.t": "2026 – heute",
@@ -135,6 +136,7 @@
       "proj.faktio.p": "Rechnungen, Belege, Kunden und Steuern an einem Ort - schlanke Buchhaltung für Selbstständige.",
       "proj.civde.p": "Deutschland als Strategiespiel: alle Kreise, 195 Städte und echte Wirtschaftsdaten auf einer Hex-Karte, nach usaciv von Andrej Karpathy.",
       "proj.zuloni.p": "Software für die Hausverwaltung, mit Lesezugang für KI-Assistenten über MCP.",
+      "proj.planets.p": "Das Sonnensystem in 3D zum Durchfliegen: Planeten, Monde und Zwergplaneten, dazu Sterne, Exoplaneten und Schwarze Löcher.",
 
       // certifications
       "cert.meta.title": "Zertifizierungen | Toni Gansel",
@@ -287,6 +289,7 @@
       "index.proj.faktio": "Invoices, receipts, clients and taxes in one place. Lean bookkeeping for freelancers.",
       "index.proj.civde": "Germany as a strategy game: every district, 195 cities and real economic data on a hex map, after Andrej Karpathy's usaciv.",
       "index.proj.zuloni": "Property management software, with read access for AI assistants via MCP.",
+      "index.proj.planets": "Fly through the solar system in 3D: planets, moons and dwarf planets, plus stars, exoplanets and black holes.",
       "index.tl.h2": "Career",
       "index.tl.p": "From JEE development through penetration testing to coding agents: every stop made the next one possible.",
       "index.tl.1.t": "2026 – today",
@@ -335,6 +338,7 @@
       "proj.faktio.p": "Invoices, receipts, customers and taxes in one place - lean bookkeeping for freelancers.",
       "proj.civde.p": "Germany as a strategy game: every district, 195 cities and real economic data on a hex map, after Andrej Karpathy's usaciv.",
       "proj.zuloni.p": "Property management software, with read access for AI assistants via MCP.",
+      "proj.planets.p": "Fly through the solar system in 3D: planets, moons and dwarf planets, plus stars, exoplanets and black holes.",
 
       // certifications
       "cert.meta.title": "Certifications | Toni Gansel",
