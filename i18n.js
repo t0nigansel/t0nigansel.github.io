@@ -133,9 +133,6 @@
       "index.art.p": "Ich schreibe über den Bau und die Prüfung von KI-Systemen und über Sicherheitsfragen aus meiner Arbeit.",
       "index.contact.h2": "Was darf bei Ihnen nicht ausfallen?",
       "index.contact.p": "Sie wollen Agenten in Ihre Abläufe einbinden oder die Qualität und Sicherheit einer LLM-Anwendung prüfen? Schreiben Sie mir, woran Ihr Team arbeitet. Ab Januar 2027 frei für neue Projekte, ausschließlich remote.",
-      "index.contact.mail": "E-Mail schreiben",
-      "index.contact.li": "Auf LinkedIn schreiben",
-      "index.contact.gh": "GitHub-Projekte ansehen",
 
 
 
@@ -314,9 +311,6 @@
       "index.art.p": "I write about building and testing AI systems and the security questions that come up in my work.",
       "index.contact.h2": "What in your system must not fail?",
       "index.contact.p": "Want to bring agents into your workflows or assess the quality and security of an LLM application? Tell me what your team is working on. Available for new remote projects from January 2027.",
-      "index.contact.mail": "Send an email",
-      "index.contact.li": "Message me on LinkedIn",
-      "index.contact.gh": "See my GitHub projects",
 
 
 

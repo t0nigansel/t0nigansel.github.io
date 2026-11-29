@@ -147,12 +147,12 @@ td:first-child{font-weight:800;font-size:17px}
 
 /* Kontakt */
 .contact{background:var(--calm);border-top:8px solid var(--blue)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+.contact .wrap>div{max-width:62ch}
 .contact h2{font-size:clamp(32px,4.5vw,52px)}
 .contact p{color:var(--soft);margin-top:14px;font-size:17px}
 
 
-.contact .mail{font-size:20px;font-weight:700;color:var(--ink)}
+.contact .mail{font-size:clamp(24px,3vw,32px);font-weight:700;color:var(--ink);margin-top:22px}
 .contact .mail a{text-decoration:underline;text-decoration-color:var(--blue);text-underline-offset:4px;text-decoration-thickness:2px}
 
 /* Fuß */
@@ -193,7 +193,7 @@ td:first-child{font-weight:800;font-size:17px}
 .cert-issuer{color:var(--soft);font-size:14px;padding-top:2px}
 .under-construction{color:var(--soft);margin-top:12px}
 
-@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.ref,.contact .wrap,.split,.cert-section{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.ref,.split,.cert-section{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.hero .head,.split2,.proj,.service-grid,.how,.svc{grid-template-columns:minmax(0,1fr)}.fig{height:330px;margin-top:24px}.nav nav{margin-left:0;font-size:14px;gap:2px 14px;order:3;width:100%}.lang{margin-left:auto}table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td:not(:first-child)::before{content:attr(data-l);display:block;font-size:13px;color:var(--soft);font-weight:600}.cert-list li{grid-template-columns:minmax(0,1fr)}.cert-date{grid-row:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover,.button:hover{transform:none}.train{display:none}}
 .li-count{color:var(--soft);font-size:14px;margin:0 0 8px}
