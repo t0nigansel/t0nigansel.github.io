@@ -400,8 +400,10 @@
         let open=false;
         const b=document.createElement('button');
         b.type='button';b.className='btn more';b.setAttribute('aria-controls',list.id);
-        const label=()=>{const k=extra.length,noun=list.dataset[en()?'nounEn':'nounDe'];
-          b.textContent=open?(en()?'Show fewer':'Weniger anzeigen'):(en()?`Show ${k} more ${noun}`:`${k} weitere ${noun} anzeigen`);
+        // kurze Beschriftung; der Name fuer Screenreader beginnt mit ihr und nennt dazu die Liste
+        const label=()=>{const all=list.children.length,noun=list.dataset[en()?'nounEn':'nounDe'];
+          b.textContent=open?(en()?'Show less':'Weniger'):(en()?`Show all ${all}`:`Alle ${all} zeigen`);
+          b.setAttribute('aria-label',`${b.textContent}: ${noun}`);
           b.setAttribute('aria-expanded',open)};
         const set=()=>{extra.forEach(e=>e.hidden=!open);label()};
         b.onclick=()=>{open=!open;set();
