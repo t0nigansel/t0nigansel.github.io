@@ -33,9 +33,9 @@
         <nav aria-label="Hauptnavigation">
           <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
           <a href="#referenzen" data-i18n="nav.refs">Auftraggeber</a>
-          <a href="projects.html" data-i18n="nav.projects">Eigene Projekte</a>
-          <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
-          <a href="articles.html" data-i18n="nav.articles">Publikationen</a>
+          <a href="#projekte" data-i18n="nav.projects">Eigene Projekte</a>
+          <a href="#zertifikate" data-i18n="nav.certs">Zertifikate</a>
+          <a href="#artikel" data-i18n="nav.articles">Publikationen</a>
           <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
         </nav>
         <div class="lang" role="group" aria-label="Sprache / Language">
@@ -158,7 +158,7 @@
         <div class="wrap">
           <h2 data-i18n="index.proj.h2">Was ich nebenbei baue</h2>
           <p class="lede" data-i18n="index.proj.p">Private Projekte, die ich neben meiner Arbeit für Kunden entwickle: mit Claude Code und Codex und mit demselben Anspruch an Qualität und Sicherheit wie im Kundenprojekt.</p>
-          <div class="proj">
+          <div class="proj" id="proj-list" data-show="6" data-noun-de="Projekte" data-noun-en="projects">
             <a class="card" href="https://www.cvkit.io" target="_blank" rel="noopener">
               <span class="live">Live</span>
               <h3>CVKit</h3>
@@ -224,19 +224,55 @@
           </div>
           <div id="zertifikate">
             <h2 data-i18n="index.cert.h2">Zertifikate</h2>
-            <p class="lede" data-i18n="index.cert.p">Die neun wichtigsten, von ISTQB bis Anthropic.</p>
-            <ul class="certs">
+            <p class="lede" data-i18n="index.cert.p">Die sechs wichtigsten zuerst, von ISTQB bis Anthropic. Alle weiteren lassen sich aufklappen.</p>
+            <ul class="certs" id="cert-list" data-show="6" data-noun-de="Zertifikate" data-noun-en="certificates">
               <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ClaudeCertifiedArchitect.pdf">Claude Certified Architect – Foundations</a><span>Anthropic</span><time>08/2026</time></li>
               <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_AI.pdf">ISTQB Certified Tester – AI Testing</a><span>iSQI</span><time>07/2026</time></li>
               <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_GenAI.pdf">ISTQB Certified Tester – Testing with Generative AI</a><span>iSQI</span><time>04/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_Security.pdf">ISTQB Advanced Level Security Tester</a><span>iSQI</span><time>03/2019</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_TestAnalayst.pdf">ISTQB Advanced Level Technical Test Analyst</a><span>German Testing Board</span><time>02/2019</time></li>
               <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/AgenticAiDevelopmentAndSecurity.pdf">Agentic AI Development &amp; Security</a><span>Coursera</span><time>03/2026</time></li>
               <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GenerativeAiLeader.pdf">Generative AI Leader</a><span>Google</span><time>11/2025</time></li>
               <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/Microsoft_Azure_AI.pdf">Azure AI Fundamentals (AI-900)</a><span>Microsoft</span><time>11/2023</time></li>
               <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GoogleCybersecurity.pdf">Google Cybersecurity Specialization</a><span>Google</span><time>10/2023</time></li>
-              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_Security.pdf">ISTQB Advanced Level Security Tester</a><span>iSQI</span><time>03/2019</time></li>
-              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_TestAnalayst.pdf">ISTQB Advanced Level Technical Test Analyst</a><span>German Testing Board</span><time>02/2019</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/34ea0e7d-ce63-4587-8f91-1de5406e7419">Evaluating AI Agents</a><span>DeepLearning.AI</span><time>06/2026</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/615884b4-5dfa-426e-912f-31284331a0d0">NVIDIA's NeMo Agent Toolkit: Making Agents Reliable</a><span>DeepLearning.AI, NVIDIA</span><time>06/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/AiPromptingForEveryone.png">AI Prompting for Everyone</a><span>DeepLearning.AI</span><time>05/2026</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/b585f233-4112-4d50-8bc8-d38478e1dc44">Claude Code: A Highly Agentic Coding Assistant</a><span>DeepLearning.AI, Anthropic</span><time>05/2026</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/0a3c4ece-0f46-4404-9cb1-bbeb7db72f22">Build Interactive Agents with Generative UI</a><span>DeepLearning.AI, CopilotKit</span><time>05/2026</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/163f7230-a325-4d62-9e8c-db6719c798ee">Spec-Driven Development with Coding Agents</a><span>DeepLearning.AI, JetBrains</span><time>05/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/RealWorldAiForEveryone.pdf">Real-World AI for Everyone</a><span>Advancing Women in Tech (AWIT)</span><time>03/2026</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/7dcf7ffa-21fb-4a36-8a01-bf7a18d5bf42">Agent Skills with Anthropic</a><span>DeepLearning.AI, Anthropic</span><time>01/2026</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/AgenticAi.png">Agentic AI</a><span>DeepLearning.AI</span><time>10/2025</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/c916fac1-dcb3-4163-ae57-c909ea038bed">Red Teaming LLM Applications</a><span>DeepLearning.AI</span><time>10/2025</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GenerativeAiForSoftwareDevelopment.pdf">Generative AI for Software Development Specialization</a><span>DeepLearning.AI</span><time>03/2025</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/SupervisedMachineLearning.pdf">Supervised Machine Learning: Regression and Classification</a><span>DeepLearning.AI, Stanford University</span><time>01/2025</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/IntroductionToDataEngineering.pdf">Introduction to Data Engineering</a><span>DeepLearning.AI, Amazon Web Services</span><time>10/2024</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ChatGptMasterFreeAiTools.pdf">ChatGPT: Master Free AI Tools to Supercharge Productivity Specialization</a><span>Vanderbilt University</span><time>09/2024</time></li>
+              <li><a href="https://learn.deeplearning.ai/accomplishments/b3ae44d7-78d0-45b7-b09a-c597e37f8470">AI Agentic Design Patterns with AutoGen</a><span>DeepLearning.AI, Microsoft, Penn State University</span><time>07/2024</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GenerativeAiAutomation.pdf">Generative AI Automation Specialization</a><span>Vanderbilt University</span><time>06/2024</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/AppliedChatGptForCybersecurity.pdf">Applied ChatGPT for Cybersecurity</a><span>Infosec</span><time>05/2024</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GenerativeAiAssistants.pdf">Generative AI Assistants</a><span>Vanderbilt University</span><time>05/2024</time></li>
+              <li><a href="https://www.coursera.org/account/accomplishments/verify/XTNHYXXJN77N">OpenAI GPTs: Creating Your Own Custom AI Assistants</a><span>Vanderbilt University</span><time>05/2024</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/TrustworthyGenerativeAi.pdf">Trustworthy Generative AI</a><span>Vanderbilt University</span><time>05/2024</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/GenerativeAiForEveryone.pdf">Generative AI for Everyone</a><span>DeepLearning.AI</span><time>11/2023</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ArtificialIntelligenceOnMicrosoftAzure.pdf">Artificial Intelligence on Microsoft Azure</a><span>Microsoft</span><time>07/2023</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/FoundationsOfUserExperienceDesign.pdf">Foundations of User Experience (UX) Design</a><span>Google</span><time>04/2023</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/IntroductionToProgrammingInSwift5.pdf">Introduction to Programming in Swift 5</a><span>LearnQuest</span><time>04/2023</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/DataScienceEthics.pdf">Data Science Ethics</a><span>University of Michigan</span><time>03/2023</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/AiForEveryone.pdf">AI For Everyone</a><span>DeepLearning.AI</span><time>12/2022</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/TheDataScientistsToolbox.pdf">The Data Scientist’s Toolbox</a><span>Johns Hopkins University</span><time>10/2020</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ProfessionalScrumMasterI.pdf">Professional Scrum Master I (PSM I)</a><span>Scrum.org</span><time>05/2020</time></li>
+              <li><a href="https://www.coursera.org/account/accomplishments/verify/SZWFDVNQJZMK">Introduction to Cybersecurity for Business</a><span>University of Colorado</span><time>02/2019</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/CertifiedEthicalHacker.pdf">Certified Ethical Hacker (CEH)</a><span>EC-Council</span><time>11/2017 – 11/2020</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/UsableSecurity.pdf">Usable Security</a><span>University of Maryland</span><time>05/2016</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/CertifiedProfessionalForSecureSoftwareEngineering.pdf">Certified Professional for Secure Software Engineering</a><span>ISSECO</span><time>11/2014 – 11/2019</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/CmapMobileAppTestingFoundationLevel.pdf">CMAP Mobile App Testing - Foundation Level</a><span>iSQI Group</span><time>05/2014</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/ISTQB_FL.pdf">ISTQB Certified Tester - Foundation Level</a><span>iSQI Group</span><time>08/2013</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/TmapNextTestEngineer.pdf">TMAP NEXT Test Engineer</a><span>EXIN</span><time>07/2013</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/HibernateSeminar.pdf">Hibernate (Seminar)</a><span>Orientation in Objects GmbH</span><time>10/2005</time></li>
+              <li><a href="https://raw.githubusercontent.com/t0nigansel/certificates/main/LinuxSystembetreuung.pdf">Linux-Systembetreuung</a><span>ILS Institut für Lernsysteme</span><time>09/2003</time></li>
             </ul>
-            <a class="link" href="certifications.html" data-i18n="index.cert.all">Alle Zertifikate ansehen</a>
           </div>
         </div>
       </section>
@@ -245,14 +281,14 @@
         <div class="wrap">
           <h2 data-i18n="index.art.h2">Publikationen</h2>
           <p class="lede" data-i18n="index.art.p">Ich schreibe über AI, Security und Quality Engineering, als Fachartikel und regelmäßig auf LinkedIn.</p>
-          <div class="arts">
+          <div class="arts" id="art-list" data-show="6" data-noun-de="Publikationen" data-noun-en="publications">
             <a href="https://github.com/t0nigansel/Fachartikel/blob/main/How_To_Test_AI.pdf">How To Test AI</a>
             <a href="https://github.com/t0nigansel/Fachartikel/blob/main/DieKinderDesTalos.pdf">Die Kinder des Talos</a>
             <a href="https://github.com/t0nigansel/Fachartikel/blob/main/Security_Jetzt_Erst_Recht.pdf">Security: Jetzt erst recht</a>
             <a href="https://github.com/t0nigansel/Fachartikel/blob/main/Sicherheit_Zugpferd.pdf">Sicherheit als Zugpferd</a>
             <a href="https://github.com/t0nigansel/Fachartikel/blob/main/IT_Projekte_im_Saldo.pdf">IT-Projekte im Saldo</a>
           </div>
-          <a class="link" href="articles.html" data-i18n="index.art.all">Alle Publikationen, inklusive aller LinkedIn-Beiträge</a>
+          <noscript><p class="lede"><a href="https://www.linkedin.com/in/toni-gansel-814813245/recent-activity/articles/">LinkedIn</a></p></noscript>
         </div>
       </section>
 
@@ -350,6 +386,36 @@
       };
       const ro=new ResizeObserver(draw);ro.observe(s);
       const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+    }
+    </script>
+    <script>
+    {
+      // Listen mit data-show zeigen die ersten N Eintraege; der Rest klappt per Knopf auf.
+      // Ohne JavaScript bleibt alles sichtbar.
+      const en=()=>document.documentElement.lang==='en';
+      const fold=list=>{
+        const n=+list.dataset.show,extra=[...list.children].slice(n);
+        list.nextElementSibling?.classList.contains('more')&&list.nextElementSibling.remove();
+        if(!extra.length)return;
+        let open=false;
+        const b=document.createElement('button');
+        b.type='button';b.className='btn more';b.setAttribute('aria-controls',list.id);
+        const label=()=>{const k=extra.length,noun=list.dataset[en()?'nounEn':'nounDe'];
+          b.textContent=open?(en()?'Show fewer':'Weniger anzeigen'):(en()?`Show ${k} more ${noun}`:`${k} weitere ${noun} anzeigen`);
+          b.setAttribute('aria-expanded',open)};
+        const set=()=>{extra.forEach(e=>e.hidden=!open);label()};
+        b.onclick=()=>{open=!open;set();
+          if(open){const f=extra[0].matches('a')?extra[0]:extra[0].querySelector('a');f?.focus()}
+          else b.scrollIntoView({block:'nearest'})};
+        new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+        list.after(b);set();
+      };
+      document.querySelectorAll('[data-show]:not(#art-list)').forEach(fold);
+      // Publikationen: Fachartikel stehen im HTML, die LinkedIn-Beitraege kommen aus articles.json
+      const arts=document.getElementById('art-list');
+      fetch('articles.json').then(r=>r.json()).then(d=>{
+        for(const p of d){const a=document.createElement('a');a.href=p.url;a.className='in';a.textContent=p.title;arts.append(a)}
+      }).catch(()=>{}).finally(()=>fold(arts));
     }
     </script>
   </body>

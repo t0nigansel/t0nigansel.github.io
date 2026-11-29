@@ -20,9 +20,11 @@ Cloudflare redirect rule). Files listed in `.assetsignore` are not uploaded.
 
 ## Adding a project
 
-Add another `<article class="service-card project-card">` to `projects.html`
-and its texts to `i18n.js` under `proj.<name>.*` (both `de` and `en`).
-On the home page, add a `.card` in the `#projekte` section with `index.proj.<name>`.
+The site is a one-pager. Add a `.card` to `#proj-list` on the home page and its
+text to `i18n.js` as `index.proj.<name>` (both `de` and `en`). Lists marked
+`data-show="6"` (projects, certificates, publications) show six entries and fold
+the rest behind a button, so order them best first. The old subpage URLs
+redirect via `_redirects`.
 
 ## Local preview
 
@@ -32,8 +34,9 @@ npx wrangler dev
 
 ## LinkedIn articles
 
-`articles.html` builds its LinkedIn list from `articles.json` (newest first).
+The Publikationen section appends the LinkedIn posts from `articles.json` (newest first)
+after the Fachartikel.
 To refresh it, run `tools/linkedin-articles.js` in the browser console on your
 LinkedIn "Articles" activity page (instructions at the top of the file) and
 replace `articles.json` with what it copies. Fachartikel (PDFs) stay in
-`articles.html`.
+`index.html` (`#art-list`).

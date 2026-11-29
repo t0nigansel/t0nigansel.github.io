@@ -136,6 +136,11 @@ td:first-child{font-weight:800;font-size:17px}
 .arts a,.compact-links a{display:flex;align-items:center;gap:12px;padding:16px;border:1.5px solid var(--rule);border-radius:14px;text-decoration:none;font-weight:600;background:var(--bg)}
 .arts a::before,.compact-links a::before{content:"PDF";font-size:13px;font-weight:800;color:var(--bg);background:var(--red);border-radius:6px;padding:2px 6px;flex:none}
 .arts a:hover,.compact-links a:hover{border-color:var(--line)}
+.arts a.in::before{content:"in";background:var(--blue)}
+
+/* Aufklappen: Listen zeigen die ersten Eintraege, der Knopf zeigt den Rest */
+[hidden]{display:none!important}
+.btn.more{margin-top:20px;background:none;color:inherit;font:inherit;font-weight:600;cursor:pointer}
 
 /* Kontakt */
 .contact{background:var(--calm);border-top:8px solid var(--blue)}
