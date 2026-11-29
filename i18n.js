@@ -18,7 +18,6 @@
       "nav.certs": "Zertifikate",
       "nav.articles": "Publikationen",
       "nav.contact": "Kontakt",
-      "nav.bookmarks": "Lesezeichen",
       "nav.projects": "Projekte",
       "nav.refs": "Auftraggeber",
       "footer.retro": "Retro-Version (Web 1.0)",
@@ -146,31 +145,6 @@
 
 
 
-      // bookmarks
-      "book.meta.title": "Lesezeichen | Toni Gansel",
-      "book.meta.description": "Seiten, die Toni Gansel gerne besucht: AI, Forschung, Security und Weiterbildung.",
-      "book.meta.ogDescription": "Eine ehrliche Linksammlung im Web-1.0-Geist.",
-      "book.marquee": "*** Hotlist !!! Coole Links !!! Bookmarke diese Seite (Strg+D) !!! ***",
-      "book.intro.kicker": "Lesezeichen",
-      "book.intro.h1": "Was ich lese und sehe.",
-      "book.intro.p": "Seiten, auf denen ich selbst oft bin.",
-      "book.cat1.kicker": "Video & Podcast",
-      "book.cat1.h2": "Was ich mir ansehe.",
-      "book.dwarkesh.blurb": "Lange, ruhige Interviews zu AI und Forschung. Hier versteht man, wie die Menschen hinter den Modellen denken.",
-      "book.allin.blurb": "Tech, Geld und Politik, laut und meinungsstark. Nicht immer meine Meinung, aber selten langweilig.",
-      "book.twominutepapers.blurb": "Kurze Zusammenfassungen aktueller AI- und Grafik-Paper. In zwei Minuten auf dem Stand der Forschung.",
-      "book.cat2.kicker": "Deep Dives",
-      "book.cat2.h2": "Wo ich schlauer werde.",
-      "book.cat2.p": "Tiefes, aktuelles Wissen. Kein Zertifikat, dafür echtes Verständnis.",
-      "book.karpathy.blurb": "Andrej Karpathy erklärt neuronale Netze so klar wie kaum jemand. Seine Videos haben mir mehr gebracht als manche Vorlesung.",
-      "book.cleverhans.blurb": "Blog über Adversarial Machine Learning: wie man AI-Systeme angreift und absichert.",
-      "book.cat3.kicker": "Lernen & Zertifizierung",
-      "book.cat3.h2": "Wo ich lerne.",
-      "book.cat3.p": "Strukturierte Kurse mit Zertifikat oder Badge.",
-      "book.deeplearning.blurb": "Hier habe ich die meisten meiner AI-Kurse gemacht. Solide, praktisch und ohne Hype.",
-      "book.coursera.blurb": "Meine Standard-Anlaufstelle für Weiterbildung. Die Hälfte meiner Zertifikate kommt von hier.",
-      "book.owasp.blurb": "Wer mit Security arbeitet, kommt an OWASP nicht vorbei. Die Top 10 sollte jeder Entwickler kennen.",
-      "book.istqb.blurb": "Der Standard für Software-Testing-Zertifizierungen. Hier halte ich mein Testwissen aktuell und hole mir neue Module.",
 
       // 404
       "e404.meta.title": "404 | Toni Gansel",
@@ -196,7 +170,6 @@
       "nav.certs": "Certificates",
       "nav.articles": "Publications",
       "nav.contact": "Contact",
-      "nav.bookmarks": "Bookmarks",
       "nav.projects": "Projects",
       "nav.refs": "Clients",
       "footer.retro": "Retro version (Web 1.0)",
@@ -324,31 +297,6 @@
 
 
 
-      // bookmarks
-      "book.meta.title": "Bookmarks | Toni Gansel",
-      "book.meta.description": "Sites Toni Gansel likes to visit: AI, research, security and learning.",
-      "book.meta.ogDescription": "An honest link collection in the Web 1.0 spirit.",
-      "book.marquee": "*** Hotlist !!! Cool links !!! Bookmark this page (Ctrl+D) !!! ***",
-      "book.intro.kicker": "Bookmarks",
-      "book.intro.h1": "What I read and watch.",
-      "book.intro.p": "Sites I actually visit a lot.",
-      "book.cat1.kicker": "Video & Podcast",
-      "book.cat1.h2": "What I watch.",
-      "book.dwarkesh.blurb": "The long, calm interviews on AI and research. If you want to understand how the people behind the models really think, this is where you start.",
-      "book.allin.blurb": "Tech, money and politics, loud and opinionated. Not always my view, but rarely boring.",
-      "book.twominutepapers.blurb": "Short, enthusiastic summaries of fresh AI and graphics papers. Perfect if you want to catch up in two minutes on what research just made possible.",
-      "book.cat2.kicker": "Deep Dives",
-      "book.cat2.h2": "Where I get smarter.",
-      "book.cat2.p": "Deep, current knowledge. No certificate, but real understanding.",
-      "book.karpathy.blurb": "Andrej Karpathy explains neural networks so well that it's actually fun. His videos taught me more than some lectures did.",
-      "book.cleverhans.blurb": "A blog on adversarial machine learning. A must if you want to know how AI systems get attacked and secured.",
-      "book.cat3.kicker": "Learning & Certification",
-      "book.cat3.h2": "Where I learn.",
-      "book.cat3.p": "Structured courses with a certificate or badge.",
-      "book.deeplearning.blurb": "Where I did most of my AI courses. Solid, practical and without the hype.",
-      "book.coursera.blurb": "My default place for further learning. Half of my certificates come from here.",
-      "book.owasp.blurb": "If you do anything with security, you can't get past OWASP. Every developer should know the Top 10.",
-      "book.istqb.blurb": "The standard for software testing certifications. This is where I keep my testing knowledge current and pick up new modules.",
 
       // 404
       "e404.meta.title": "404 | Toni Gansel",

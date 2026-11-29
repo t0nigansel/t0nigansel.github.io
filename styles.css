@@ -15,7 +15,6 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 body[data-page=cert]{--pc:var(--green)}
 body[data-page=art]{--pc:var(--red)}
-body[data-page=book]{--pc:var(--amber)}
 a{color:inherit}
 img{max-width:100%}
 h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
