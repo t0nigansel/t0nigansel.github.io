@@ -78,6 +78,9 @@ th{text-align:left;font-size:14px;color:var(--soft);font-weight:600;padding:8px 
 td{padding:16px 12px 16px 0;border-bottom:1px solid var(--rule);vertical-align:top}
 td:first-child{font-weight:800;font-size:17px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tools-label{font-size:14px;font-weight:600;color:var(--soft);margin:20px 0 0}
+.tools-label+.pills{margin-top:8px}
+.pills.now span{border-color:var(--line);font-weight:600}
 .pills span,.cert-summary span{border:1.5px solid var(--rule);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:500;background:var(--bg)}
 
 /* Arbeitsweise */
