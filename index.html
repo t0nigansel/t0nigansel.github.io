@@ -34,7 +34,7 @@
         <a class="logo" href="index.html"><i>TG</i>Toni Gansel</a>
         <nav aria-label="Hauptnavigation">
           <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
-          <a href="#referenzen" data-i18n="nav.refs">Referenzen</a>
+          <a href="#referenzen" data-i18n="nav.refs">Auftraggeber</a>
           <a href="projects.html" data-i18n="nav.projects">Projekte</a>
           <a href="certifications.html" data-i18n="nav.certs">Zertifikate</a>
           <a href="articles.html" data-i18n="nav.articles">Artikel</a>
@@ -104,22 +104,11 @@
       </section>
 
       <section class="band tint" id="referenzen">
-        <div class="wrap ref">
-          <div>
-            <h2 data-i18n="index.ref.h2">Systeme, die nicht ausfallen dürfen</h2>
-            <p class="lede" data-i18n="index.ref.p">Ein Auszug aus Projekten, in denen Qualität und Sicherheit keine Nebensache sind.</p>
-            <div class="pills" aria-label="Auftraggeber">
-              <span>Volkswagen</span><span data-i18n="index.ref.c1">Bundesagentur für Arbeit</span><span>Deutsche Bundesbank</span><span data-i18n="index.ref.c2">Schulbehörde Hamburg</span><span data-i18n="index.ref.c3">Schulbehörde Schleswig-Holstein</span>
-            </div>
+        <div class="wrap ref" style="align-items:center">
+          <h2 data-i18n="index.ref.h2">Auftraggeber (Auswahl)</h2>
+          <div class="pills" style="margin-top:0">
+            <span>Volkswagen</span><span data-i18n="index.ref.c1">Bundesagentur für Arbeit</span><span>Deutsche Bundesbank</span><span data-i18n="index.ref.c2">Schulbehörde Hamburg</span><span data-i18n="index.ref.c3">Schulbehörde Schleswig-Holstein</span>
           </div>
-          <table class="stack">
-            <thead><tr><th data-i18n="index.ref.th1">System</th><th data-i18n="index.ref.th2">Was es trägt</th><th data-i18n="index.ref.th3">Mein Beitrag</th></tr></thead>
-            <tbody>
-              <tr><td data-i18n="index.ref.epa.n">Elektronische Patientenakte (ePA)</td><td data-i18n="index.ref.epa.w">Gesundheitsdaten der gesetzlich Versicherten in Deutschland</td><td data-i18n="index.ref.epa.b">Last- und Performancetests mit JMeter, Kubernetes, Prometheus und Grafana</td></tr>
-              <tr><td>Cell Broadcast</td><td data-i18n="index.ref.cb.w">Bundesweites Warnsystem für Notfälle</td><td data-i18n="index.ref.cb.b">Testmanagement: Validierung von XML-Transformationen bei großen Datenmengen, Tests mit fehlenden, manipulierten und falsch typisierten Werten</td></tr>
-              <tr><td>ALLEGRO</td><td data-i18n="index.ref.al.w">Berechnung der Grundsicherung (ALG II) für die Bundesagentur für Arbeit</td><td data-i18n="index.ref.al.b">Security-, Performance-, Usability- und Barrierefreiheitstests</td></tr>
-            </tbody>
-          </table>
         </div>
       </section>
 
@@ -288,7 +277,7 @@
           const dy=Math.abs(hubY-y),bx=hubX-dy-30;
           o+=`<path d="M-20 ${y}H${bx}L${bx+dy} ${hubY}H${hubX}" fill="none" stroke="${cols[i]}" stroke-width="${sw}" stroke-linejoin="round"/>`;
           const st=narrow?t.st[i].slice(0,1):(W<1050?t.st[i].slice(0,2):t.st[i]);
-          const x0=narrow?W*0.3:Math.max(W*0.3,270),x1=bx-(narrow?10:60);
+          const x0=narrow?W*0.3:Math.max(W*0.3,270),x1=Math.min(bx-(narrow?10:60),hubX-r-(narrow?50:85));
           st.forEach((n,k)=>{
             const x=st.length>1?x0+(x1-x0)*k/(st.length-1):(x0+x1)/2;
             o+=`<circle cx="${x}" cy="${y}" r="${sw*0.75}" fill="var(--bg)" stroke="var(--line)" stroke-width="4"/>`;
@@ -304,7 +293,6 @@
         o+=`<text x="${hubX+r+8}" y="${hubY-sw-26}" font-size="${narrow?14:17}" font-weight="800">${t.hub}</text>`;
         o+=`<text x="${hubX+r+8}" y="${hubY-sw-8}" font-size="${narrow?13:14}" style="fill:var(--soft)">${t.sub}</text>`;
         s.innerHTML=o;
-        document.querySelectorAll('.stack tbody td').forEach(td=>{td.dataset.l=td.closest('table').rows[0].cells[td.cellIndex].textContent});
       };
       const ro=new ResizeObserver(draw);ro.observe(s);
       const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
