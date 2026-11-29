@@ -138,6 +138,7 @@
       "index.art.all": "Alle Publikationen, inklusive aller LinkedIn-Beiträge",
       "index.contact.h2": "Lust auf AI Engineering mit Bodenhaftung?",
       "index.contact.p": "Erzählen Sie mir kurz, was Ihr System leisten muss und wo es weh tut. Ab Januar 2027 frei für neue Projekte, remote für Kunden weltweit.",
+      "index.contact.mail": "E-Mail schreiben",
       "index.contact.li": "Auf LinkedIn schreiben",
       "index.contact.gh": "GitHub-Projekte ansehen",
 
@@ -371,6 +372,7 @@
       "index.art.all": "All publications, including every LinkedIn post",
       "index.contact.h2": "Up for AI engineering that keeps its feet on the ground?",
       "index.contact.p": "Tell me briefly what your system has to do and where it hurts. Open for new projects from January 2027, remote for clients worldwide.",
+      "index.contact.mail": "Send an email",
       "index.contact.li": "Message me on LinkedIn",
       "index.contact.gh": "See my GitHub projects",
 

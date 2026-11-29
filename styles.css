@@ -137,6 +137,8 @@ td:first-child{font-weight:800;font-size:17px}
 .contact p{opacity:.92;margin-top:14px;font-size:17px}
 .contact .btn{border-color:#fff;color:#fff}
 .contact .btn.main{background:#fff;color:#0a3fb0}
+.contact .mail{font-size:20px;font-weight:700;opacity:1}
+.contact .mail a{color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 
 /* Fuß */
 .foot{padding:28px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 24px;max-width:calc(1240px + 10vw);margin:0 auto;border-top:1px solid var(--rule)}
