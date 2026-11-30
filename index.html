@@ -365,21 +365,21 @@
           o+=`<circle class="train" r="${sw*0.45}" style="fill:var(--bg);stroke:${cols[i]}" stroke-width="3"><animateMotion dur="9s" begin="${-i*3}s" repeatCount="indefinite" path="${p}"/></circle>`;
         });
         // Knotenpunkt: Foto, Name und Rolle; fuehrt zum Kontakt
-        o+=`<a class="stop" href="#kontakt" aria-label="${t.hub}, AI Engineer. ${t.go}"><title>${t.go}</title>`;
+        o+=`<a class="stop" href="#kontakt" aria-label="${t.hub}, AI Engineer. ${t.go}">`;
         o+=`<circle class="ring" cx="${hubX}" cy="${hubY}" r="${r}" fill="var(--bg)" stroke="var(--line)" stroke-width="${narrow?7:9}"/>`;
         o+=`<image href="assets/toni-portrait.jpg" x="${hubX-r+6}" y="${hubY-r+6}" width="${2*r-12}" height="${2*r-12}" preserveAspectRatio="xMidYMid slice" clip-path="url(#face)"/>`;
         if(narrow)o+=`<text x="${hubX}" y="${hubY-r-12}" text-anchor="middle" font-size="14" font-weight="800">${t.hub}</text>`;
         else{o+=`<text x="${hubX}" y="${hubY-r-32}" text-anchor="middle" font-size="17" font-weight="800">${t.hub}</text>`;
           o+=`<text x="${hubX}" y="${hubY-r-13}" text-anchor="middle" font-size="14" style="fill:var(--soft)">AI Engineer</text>`;}
-        o+=`</a>`;
+        o+=`<title>${t.go}</title></a>`;
         // Endstation: das Projekt des Kunden
         const ea=narrow?'end':'middle',ex=narrow?W-4:endX;
-        o+=`<a class="stop" href="#kontakt" aria-label="${t.end}, ${t.endSub}: ${t.go}"><title>${t.go}</title>`;
+        o+=`<a class="stop" href="#kontakt" aria-label="${t.end}, ${t.endSub}: ${t.go}">`;
         o+=`<circle class="ring" cx="${endX}" cy="${hubY}" r="${tr+6}" fill="var(--bg)" stroke="var(--line)" stroke-width="5"/>`;
         o+=`<circle cx="${endX}" cy="${hubY}" r="${tr*0.55}" style="fill:var(--line)"/>`;
         o+=`<text x="${ex}" y="${hubY+tr+(narrow?26:30)}" text-anchor="${ea}" font-size="${narrow?14:17}" font-weight="800">${t.end}</text>`;
         o+=`<text x="${ex}" y="${hubY+tr+(narrow?43:49)}" text-anchor="${ea}" font-size="${narrow?13:14}" style="fill:var(--soft)">${t.endSub}</text>`;
-        o+=`</a>`;
+        o+=`<title>${t.go}</title></a>`;
         s.innerHTML=o;
       };
       const ro=new ResizeObserver(draw);ro.observe(s);
