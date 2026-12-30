@@ -1,6 +1,6 @@
 /* www.tgansel.com
-   Idee: ein Liniennetzplan. Vier Linien (AI blau, Security rot, Quality grün, Agentic Tooling ocker)
-   laufen im Umsteigeknoten Toni zusammen. Weißer Grund, Nacht #0e1116, Figtree.
+   Idee: im Kopf der Startseite läuft ein Agent in einen Angriff, und die Sperre hält.
+   Agent blau, Angriff rot, Prüffall grün. Weißer Grund, Nacht #0e1116, Figtree.
    Farben: gedeckt, je eine helle und dunkle Variante; jede erreicht 4,5:1 auf Grund,
    Tönung und Kontaktfläche, taugt also auch für Text.
    Die Retro-Version liegt unverändert unter /retro/. */
@@ -45,22 +45,38 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 .btn.main,.button.primary{background:var(--blue);border-color:var(--blue);color:var(--bg)}
 .btn:hover,.button:hover{transform:translateY(-1px)}
 
-/* Startseite: Kopf und Netzplan */
+/* Startseite: Kopf und Agentenlauf */
 .hero{padding-bottom:24px}
-.hero .head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
-.hero h1{font-size:clamp(44px,7vw,84px)}
-.hero .role{font-size:clamp(19px,2vw,24px);font-weight:600;margin-top:14px;max-width:30ch}
+.hero .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px 64px;align-items:center}
+.hero h1{font-size:clamp(34px,3.9vw,52px)}
+.hero h1>span{display:block}
+.hero h1 i{font-style:normal;white-space:nowrap}
+.hero .lede{margin-top:22px;max-width:46ch}
 .status{display:inline-flex;align-items:center;gap:10px;font-weight:600;margin-bottom:18px}
-.status b{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 25%,transparent)}
-.fig{position:relative;height:380px;margin-top:36px}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.fig text{font-family:Figtree,system-ui,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round;fill:var(--ink)}
-.fig .stop{cursor:pointer;text-decoration:none}
-.fig .stop .ring{transition:stroke .2s}
-.fig .stop:hover .ring,.fig .stop:focus-visible .ring{stroke:var(--amber)}
-.fig .stop:focus{outline:none}
-.fig .stop:focus-visible text{text-decoration:underline}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));border-top:3px solid var(--line);margin-top:20px}
+.status b{flex:none;width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 25%,transparent)}
+.who{display:flex;align-items:center;gap:16px;margin-top:32px}
+.who img{flex:none;width:96px;height:96px;border-radius:50%;object-fit:cover}
+.who strong{display:block;font-size:18px;font-weight:800}
+.who span{color:var(--soft);font-size:15px}
+.run{margin:0;border:2px solid var(--line);border-radius:18px;overflow:hidden}
+.run figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:14px 22px;border-bottom:1px solid var(--rule)}
+.run figcaption span{color:var(--soft);font-size:14px;line-height:1.8}
+.run ol{list-style:none;margin:0;padding:0}
+.run li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:2px 18px;padding:13px 22px;--c:var(--soft)}
+.run li+li{border-top:1px solid var(--rule)}
+.run li>b{color:var(--c)}
+.run p{overflow-wrap:anywhere}
+.run small{display:block;color:var(--soft);font-size:14px;font-weight:400}
+.run code{font:500 .92em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.run .agent{--c:var(--blue)}
+.run .attack{--c:var(--red);background:color-mix(in srgb,var(--red) 10%,var(--bg))}
+.run .deny{--c:var(--ink)}
+.run .pass{--c:var(--green);background:color-mix(in srgb,var(--green) 12%,var(--bg))}
+.run :is(.deny,.pass) p{font-weight:700}
+/* Läuft einmal ab; der Platz ist reserviert, bei reduzierter Bewegung steht alles sofort da */
+.run li{animation:step .35s ease-out calc(var(--i)*.55s + .3s) backwards}
+@keyframes step{from{opacity:0;transform:translateY(6px)}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));border-top:3px solid var(--line);margin-top:clamp(36px,4vw,56px)}
 .facts div{padding:16px 16px 4px 0}
 .facts strong{display:block;font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 .facts span{color:var(--soft);font-size:15px}
@@ -192,7 +208,7 @@ td:first-child{font-weight:800;font-size:17px}
 .cert-issuer{color:var(--soft);font-size:14px;padding-top:2px}
 .under-construction{color:var(--soft);margin-top:12px}
 
-@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.ref,.split,.cert-section{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.hero .head,.split2,.proj,.service-grid,.how,.svc{grid-template-columns:minmax(0,1fr)}.fig{height:330px;margin-top:24px}.nav nav{margin-left:0;font-size:14px;gap:2px 14px;order:3;width:100%}.lang{margin-left:auto}table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td:not(:first-child)::before{content:attr(data-l);display:block;font-size:13px;color:var(--soft);font-weight:600}.cert-list li{grid-template-columns:minmax(0,1fr)}.cert-date{grid-row:auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover,.button:hover{transform:none}.train{display:none}}
+@media(max-width:900px){.hero .head{grid-template-columns:minmax(0,1fr)}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.ref,.split,.cert-section{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.split2,.proj,.service-grid,.how,.svc{grid-template-columns:minmax(0,1fr)}.run li{grid-template-columns:minmax(0,1fr);padding:11px 16px}.run figcaption{padding:12px 16px}.who img{width:80px;height:80px}.nav nav{margin-left:0;font-size:14px;gap:2px 14px;order:3;width:100%}.lang{margin-left:auto}table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td:not(:first-child)::before{content:attr(data-l);display:block;font-size:13px;color:var(--soft);font-weight:600}.cert-list li{grid-template-columns:minmax(0,1fr)}.cert-date{grid-row:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover,.button:hover{transform:none}.run li{animation:none}}
 .li-count{color:var(--soft);font-size:14px;margin:0 0 8px}
